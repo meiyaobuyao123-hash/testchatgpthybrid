@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "platform": "Kalshi",
   "metric_label": "\u7d2f\u8ba1\u6210\u4ea4\u91cf",
   "source": "https://api.elections.kalshi.com/trade-api/v2/markets",
@@ -9,99 +9,99 @@
     "metric": "volume_fp"
   },
   "rows_fetched": 5000,
-  "positive_rows": 154,
-  "sample_rows": 154,
-  "sum_volume1mo": 209509.42000000004,
-  "last_event_volume1mo": 2.45,
+  "positive_rows": 139,
+  "sample_rows": 139,
+  "sum_volume1mo": 239693.62000000005,
+  "last_event_volume1mo": 0.33,
   "topics": [
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "topic": "Unclassified",
-      "volume1mo": 177399.39000000004,
-      "share_pct": 84.67370584100705,
-      "event_count": 139,
+      "volume1mo": 187064.26000000004,
+      "share_pct": 78.04307014930143,
+      "event_count": 106,
       "example": {
-        "title": "yes Bayern Munich,yes Aston Villa,yes Leeds United,yes Brighton,yes Liverpool,yes Bournemouth,yes Over 2.5 goals scored,yes Atletico,yes Real Madrid,yes Barcelona,yes Over 1.5 goals scored,no Over 4.5 goals scored,yes Lens,yes PSG,yes Over 2.5 goals scored,yes Oklahoma City,yes Orlando,yes Inter,yes Lazio,yes Napoli",
-        "volume": 30000.0,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026SZ7P4OF5WQLMIBFQ",
+        "title": "yes Atlanta,yes Boston,yes Cleveland,yes Sacramento,yes Orlando,yes Baltimore,yes San Francisco,yes Carolina",
+        "volume": 41666.66,
+        "event_ticker": "KXMVECROSSCATEGORY-S20264LJLRYPZURX73B3K",
         "category": "Exotics"
       }
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "topic": "Tech & Science",
-      "volume1mo": 32082.75,
-      "share_pct": 15.313273264753438,
-      "event_count": 13,
+      "volume1mo": 26837.37,
+      "share_pct": 11.196530804616325,
+      "event_count": 19,
       "example": {
-        "title": "yes Lehigh,yes Army,yes Alabama,yes Miami (FL),yes Boise St.,yes BYU,yes Central Michigan,yes UConn,yes Tennessee Tech,yes Wake Forest,yes Georgia,yes Harvard,yes North Dakota,yes Northwestern,yes Liberty,yes Northern Arizona,yes Louisville,yes LSU,yes Louisiana Tech,yes Ohio St.,yes Marshall,yes Navy,yes North Carolina,yes Notre Dame,yes Penn St.,yes Indiana,yes Hawai'i,yes Florida International,yes Tennessee,yes Old Dominion",
-        "volume": 16666.66,
-        "event_ticker": "KXMVECROSSCATEGORY-S20265EQSHKY5RPG6AQVH",
+        "title": "yes Kirk Cousins: 1+,yes Trevor Lawrence: 200+,yes T.J. Hockenson: 3+,yes Isaiah Likely: 4+,yes Isaiah Likely: 40+,yes Anthony Richardson Sr.: 6+,yes Anthony Richardson Sr.: 25+,yes Bijan Robinson: 1+,yes Justin Jefferson: 1+,yes Derrick Henry: 1+,yes Anthony Richardson Sr.: 1+,yes Cam Skattebo: 1+,yes Isaiah Likely: 1+,yes Chris Rodriguez Jr.: 1+,yes Tony Pollard: 1+",
+        "volume": 7142.85,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026NIFPP2EXN7IJYYS3",
         "category": "Exotics"
       }
     },
     {
-      "date": "2026-11-28",
-      "topic": "Business/Economy",
-      "volume1mo": 21.03,
-      "share_pct": 0.010037734818797169,
-      "event_count": 1,
-      "example": {
-        "title": "yes UCLA over 16.5 points,yes USC over 20.5 points",
-        "volume": 21.03,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026DXYFJZCJKBMBREVS",
-        "category": "Exotics"
-      }
-    },
-    {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "topic": "Geopolitics",
-      "volume1mo": 6.25,
-      "share_pct": 0.0029831594207076696,
-      "event_count": 1,
+      "volume1mo": 21850.610000000004,
+      "share_pct": 9.116058241349936,
+      "event_count": 12,
       "example": {
-        "title": "yes Paardekooper / Torcq,yes Kamath / Warik,yes Anton Arzhankin,yes Rihards Neimanis,yes Karan Singh,yes Kris van Wyk",
-        "volume": 6.25,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026ST4US7ZCJ6R2APIP",
+        "title": "yes T.J. Hockenson: 1+,yes Justice Hill: 1+,yes Mike Gesicki: 1+,yes Tyler Warren: 1+,yes Brenton Strange: 1+",
+        "volume": 9090.9,
+        "event_ticker": "KXMVECROSSCATEGORY0-S20263LYP43KBBHVLG6M6",
+        "category": "Exotics"
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "topic": "Sports",
+      "volume1mo": 3941.38,
+      "share_pct": 1.6443408047323076,
+      "event_count": 2,
+      "example": {
+        "title": "yes Tuncay Duran,yes Niklas Guttau,yes Jacopo Bilardo,yes Imanol Lopez Morillo,yes Jannik Maute,yes Joshua Sheehy,yes Josip Simundza,yes G2,yes FUT Esports,yes PVISION,yes Anton Arzhankin,yes Pierluigi Basile,yes Rihards Neimanis,yes Anna Petkovic,yes Nellie Taraba Wallberg",
+        "volume": 3846.15,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026RLP5DRUXFGHTJ7AA",
         "category": "Exotics"
       }
     }
   ],
   "topics_with_total": [
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "topic": "Unclassified",
-      "volume1mo": "177399.39000000",
-      "share_pct": "84.67370584",
-      "event_count": "139"
+      "volume1mo": "187064.26000000",
+      "share_pct": "78.04307015",
+      "event_count": "106"
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "topic": "Tech & Science",
-      "volume1mo": "32082.75000000",
-      "share_pct": "15.31327326",
-      "event_count": "13"
+      "volume1mo": "26837.37000000",
+      "share_pct": "11.19653080",
+      "event_count": "19"
     },
     {
-      "date": "2026-11-28",
-      "topic": "Business/Economy",
-      "volume1mo": "21.03000000",
-      "share_pct": "0.01003773",
-      "event_count": "1"
-    },
-    {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "topic": "Geopolitics",
-      "volume1mo": "6.25000000",
-      "share_pct": "0.00298316",
-      "event_count": "1"
+      "volume1mo": "21850.61000000",
+      "share_pct": "9.11605824",
+      "event_count": "12"
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
+      "topic": "Sports",
+      "volume1mo": "3941.38000000",
+      "share_pct": "1.64434080",
+      "event_count": "2"
+    },
+    {
+      "date": "2026-11-29",
       "topic": "Total",
-      "volume1mo": "209509.42000000",
+      "volume1mo": "239693.62000000",
       "share_pct": "100.00000000",
-      "event_count": "154"
+      "event_count": "139"
     }
   ]
 }
