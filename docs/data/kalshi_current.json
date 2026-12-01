@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "platform": "Kalshi",
   "metric_label": "\u7d2f\u8ba1\u6210\u4ea4\u91cf",
   "source": "https://api.elections.kalshi.com/trade-api/v2/markets",
@@ -9,79 +9,99 @@
     "metric": "volume_fp"
   },
   "rows_fetched": 5000,
-  "positive_rows": 299,
-  "sample_rows": 299,
-  "sum_volume1mo": 265973.95,
-  "last_event_volume1mo": 0.03,
+  "positive_rows": 130,
+  "sample_rows": 130,
+  "sum_volume1mo": 108327.80000000008,
+  "last_event_volume1mo": 0.35,
   "topics": [
     {
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "topic": "Unclassified",
-      "volume1mo": 146065.62,
-      "share_pct": 54.91726539384778,
-      "event_count": 213,
+      "volume1mo": 86727.30000000008,
+      "share_pct": 80.06005845221634,
+      "event_count": 105,
       "example": {
-        "title": "no Target Price: $550.93,yes Target Price: $59,200.86,no Target Price: $0.0575691,no Target Price: $1,649.57,no Target Price: $66.3785,no Target Price: $2.9924,yes Target Price: $71.3248,no Target Price: $0.9354,no Target Price: $750.6566",
-        "volume": 9090.9,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026Q7IEDTIGFTJSLGLH",
-        "category": ""
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "topic": "Tech & Science",
-      "volume1mo": 85798.23,
-      "share_pct": 32.25813279834359,
-      "event_count": 78,
-      "example": {
-        "title": "yes Luca Castagnola,yes Jiri Cizek,yes Nikita Belozertsev,yes Mario Gonzalez Fernandez,yes Niklas Guttau,yes Imanol Lopez Morillo,yes Joshua Charlton,yes Lorenzo Rottoli,yes Ben Jones,yes Shuai Zhang,yes Anna-Lena Friedsam,yes Jessika Ponchet,yes Elena Pridankina",
-        "volume": 10000.0,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026RIGSGFBRD4HVSLMV",
+        "title": "yes Luciano Emanuel Ambrogi,yes Lorenzo Claverie,yes Felipe Meligeni Alves,yes Miguel Tobon,yes Ryan Peniston,yes Over 1.5 goals scored,yes Switzerland,no Tie,no Tie,no Iceland,yes Sweden,yes Netherlands,yes England,yes Norway,yes Karl-Anthony Towns,yes Jalen Johnson: 4+,yes Davion Mitchell: 6+,yes Darius Garland: 4+,yes LeBron James: 6+,yes New York,yes Joel Embiid: 10+,yes Alperen Sengun: 6+,yes Josh Hart: 1+,yes Lucas Raymond: 1+,yes Ilya Protas: 1+",
+        "volume": 14285.71,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026UVDHVL3EBVUMTJTQ",
         "category": "Exotics"
       }
     },
     {
-      "date": "2026-11-30",
-      "topic": "Business/Economy",
-      "volume1mo": 34110.100000000006,
-      "share_pct": 12.824601807808623,
+      "date": "2026-12-01",
+      "topic": "Tech & Science",
+      "volume1mo": 16035.180000000002,
+      "share_pct": 14.802460679530085,
+      "event_count": 12,
+      "example": {
+        "title": "yes Luciano Emanuel Ambrogi,yes Ryan Peniston,yes Pavlos Tsitsipas,yes Faucon / Nortey,yes Rafael Augusto Garcia Finetto,yes Juan David Velasquez,yes Yassine Dlimi,yes Roberto Ferrer Guimaraes,yes Nicolas Zanellato,yes Benjamin Thomas George,yes Reid Jarvis,yes Daniel Kliebhan,yes Rohan Sachdev,yes William Nolan,yes Niemeier / Wirges,yes Celia Cervino Ruiz,yes Dune Vaissaud,yes Clemence Mercier,yes Daria Egorova,yes Tatjana Maria,yes Laura Samson",
+        "volume": 12500.0,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026O6OD6G5B2EQHAZ2I",
+        "category": "Exotics"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "topic": "Geopolitics",
+      "volume1mo": 3899.3100000000004,
+      "share_pct": 3.599546930704766,
       "event_count": 8,
       "example": {
-        "title": "yes Brandon Perez,yes Mathys Braun,yes Ioannis Kountourakis,yes Viktor Markov,yes Alexander Bernard,yes Nino Ehrenschneider,yes Gray Voelzke,yes Juan Pablo Ficovich,yes Patricio Alvarado,yes Sergey Fomin,yes Nicolas Hollender,yes Luka Talan Lopatic,yes Stefan Horia Haita,yes Niklas Guttau,yes Viktor Frydrych,yes Matteo Fondriest,yes Ryan Peniston,yes Federico Arnaboldi,yes Jacopo Bilardo,yes Nicolas Esteban Rico Arias,yes Juan Cruz Martin Manzano,yes Joshua Charlton,yes Tomas Curras Abasolo,yes Bruno Pujol Navarro,yes Vladislav Melnic,yes Ben Jones,yes Fermin Tenti",
-        "volume": 15000.0,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026OGML4BHBUHKW6W5R",
+        "title": "yes Luciano Emanuel Ambrogi,yes Lorenzo Claverie,yes Ivan Dreycopp,yes Tomas Farjat,yes Lucio Ratti,yes Gonzalo Villanueva,yes Ryan Peniston,yes Pavlos Tsitsipas,yes Rafael Augusto Garcia Finetto,yes Artiom Dorofeev,yes Lucca C Pignaton,yes Roberto Ferrer Guimaraes,yes Nicolas Zanellato,yes Raul Garcia,yes Aydan Gomez Osorio,yes Jose Pablo Coello,yes Rohan Sachdev,yes Andreas Timini,yes Marcel Hornung,yes Gavrila / Sakellaridi,yes Francesca Gandolfi,yes Clemence Mercier,yes Ava Catanzarite,yes Mika Stojsavljevic,yes Ayana Akli,yes Daria Egorova,yes Tatjana Maria",
+        "volume": 1250.0,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026USSKLIQQMDNDHBK2",
+        "category": "Exotics"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "topic": "Business/Economy",
+      "volume1mo": 1666.01,
+      "share_pct": 1.537933937548809,
+      "event_count": 5,
+      "example": {
+        "title": "yes Luciano Emanuel Ambrogi,yes Lucas Andrade Da Silva,yes Javier Barranco Cosano,yes Matias Soto,yes Lorenzo Claverie,yes Ivan Dreycopp,yes Igor Marcondes,yes Franco Agamenone,yes Federico Agustin Gomez,yes Felipe Meligeni Alves,yes Nicolas Kicker,yes Tomas Farjat,yes Miguel Tobon,yes Pedro Sakamoto,yes Lucio Ratti,yes Alessio Vasquez,yes Gonzalo Villanueva,yes Ryan Peniston,yes Pavlos Tsitsipas,yes Nicolas Zanellato,yes Yuliana Lizarazo,yes Andrea Ocampo,yes Ava Catanzarite,yes Varvara Lepchenko,yes Tatjana Maria,yes Anastasia Zolotareva,yes Mell Elizabeth Reasco Gonzalez,yes Marie Vogt",
+        "volume": 1322.88,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026VRUHAYOIF4WAQEYS",
         "category": "Exotics"
       }
     }
   ],
   "topics_with_total": [
     {
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "topic": "Unclassified",
-      "volume1mo": "146065.62000000",
-      "share_pct": "54.91726539",
-      "event_count": "213"
+      "volume1mo": "86727.30000000",
+      "share_pct": "80.06005845",
+      "event_count": "105"
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "topic": "Tech & Science",
-      "volume1mo": "85798.23000000",
-      "share_pct": "32.25813280",
-      "event_count": "78"
+      "volume1mo": "16035.18000000",
+      "share_pct": "14.80246068",
+      "event_count": "12"
     },
     {
-      "date": "2026-11-30",
-      "topic": "Business/Economy",
-      "volume1mo": "34110.10000000",
-      "share_pct": "12.82460181",
+      "date": "2026-12-01",
+      "topic": "Geopolitics",
+      "volume1mo": "3899.31000000",
+      "share_pct": "3.59954693",
       "event_count": "8"
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-12-01",
+      "topic": "Business/Economy",
+      "volume1mo": "1666.01000000",
+      "share_pct": "1.53793394",
+      "event_count": "5"
+    },
+    {
+      "date": "2026-12-01",
       "topic": "Total",
-      "volume1mo": "265973.95000000",
+      "volume1mo": "108327.80000000",
       "share_pct": "100.00000000",
-      "event_count": "299"
+      "event_count": "130"
     }
   ]
 }
