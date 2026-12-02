@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "platform": "Kalshi",
   "metric_label": "\u7d2f\u8ba1\u6210\u4ea4\u91cf",
   "source": "https://api.elections.kalshi.com/trade-api/v2/markets",
@@ -9,99 +9,99 @@
     "metric": "volume_fp"
   },
   "rows_fetched": 5000,
-  "positive_rows": 130,
-  "sample_rows": 130,
-  "sum_volume1mo": 108327.80000000008,
-  "last_event_volume1mo": 0.35,
+  "positive_rows": 97,
+  "sample_rows": 97,
+  "sum_volume1mo": 114869.21,
+  "last_event_volume1mo": 0.84,
   "topics": [
     {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "topic": "Unclassified",
-      "volume1mo": 86727.30000000008,
-      "share_pct": 80.06005845221634,
-      "event_count": 105,
+      "volume1mo": 62470.75,
+      "share_pct": 54.38424274006933,
+      "event_count": 68,
       "example": {
-        "title": "yes Luciano Emanuel Ambrogi,yes Lorenzo Claverie,yes Felipe Meligeni Alves,yes Miguel Tobon,yes Ryan Peniston,yes Over 1.5 goals scored,yes Switzerland,no Tie,no Tie,no Iceland,yes Sweden,yes Netherlands,yes England,yes Norway,yes Karl-Anthony Towns,yes Jalen Johnson: 4+,yes Davion Mitchell: 6+,yes Darius Garland: 4+,yes LeBron James: 6+,yes New York,yes Joel Embiid: 10+,yes Alperen Sengun: 6+,yes Josh Hart: 1+,yes Lucas Raymond: 1+,yes Ilya Protas: 1+",
-        "volume": 14285.71,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026UVDHVL3EBVUMTJTQ",
+        "title": "yes Oklahoma City,yes Philadelphia,yes Los Angeles L,yes Detroit,yes Minnesota,yes New York,yes Dallas,yes Phoenix,yes San Antonio,yes Charleston,yes Samford,yes Notre Dame",
+        "volume": 6000.0,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026PVOI4QDYZWYRWZTV",
         "category": "Exotics"
       }
     },
     {
-      "date": "2026-12-01",
-      "topic": "Tech & Science",
-      "volume1mo": 16035.180000000002,
-      "share_pct": 14.802460679530085,
-      "event_count": 12,
-      "example": {
-        "title": "yes Luciano Emanuel Ambrogi,yes Ryan Peniston,yes Pavlos Tsitsipas,yes Faucon / Nortey,yes Rafael Augusto Garcia Finetto,yes Juan David Velasquez,yes Yassine Dlimi,yes Roberto Ferrer Guimaraes,yes Nicolas Zanellato,yes Benjamin Thomas George,yes Reid Jarvis,yes Daniel Kliebhan,yes Rohan Sachdev,yes William Nolan,yes Niemeier / Wirges,yes Celia Cervino Ruiz,yes Dune Vaissaud,yes Clemence Mercier,yes Daria Egorova,yes Tatjana Maria,yes Laura Samson",
-        "volume": 12500.0,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026O6OD6G5B2EQHAZ2I",
-        "category": "Exotics"
-      }
-    },
-    {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "topic": "Geopolitics",
-      "volume1mo": 3899.3100000000004,
-      "share_pct": 3.599546930704766,
-      "event_count": 8,
+      "volume1mo": 22025.300000000003,
+      "share_pct": 19.17424173109574,
+      "event_count": 14,
       "example": {
-        "title": "yes Luciano Emanuel Ambrogi,yes Lorenzo Claverie,yes Ivan Dreycopp,yes Tomas Farjat,yes Lucio Ratti,yes Gonzalo Villanueva,yes Ryan Peniston,yes Pavlos Tsitsipas,yes Rafael Augusto Garcia Finetto,yes Artiom Dorofeev,yes Lucca C Pignaton,yes Roberto Ferrer Guimaraes,yes Nicolas Zanellato,yes Raul Garcia,yes Aydan Gomez Osorio,yes Jose Pablo Coello,yes Rohan Sachdev,yes Andreas Timini,yes Marcel Hornung,yes Gavrila / Sakellaridi,yes Francesca Gandolfi,yes Clemence Mercier,yes Ava Catanzarite,yes Mika Stojsavljevic,yes Ayana Akli,yes Daria Egorova,yes Tatjana Maria",
-        "volume": 1250.0,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026USSKLIQQMDNDHBK2",
+        "title": "no Keon Ellis: 4+,no Michael Porter Jr.: 6+,no Noah Clowney: 4+,no Bennett Stirtz: 4+,no Jared McCain: 4+,no Kenrich Williams: 4+,no Neemias Queta: 4+,no Christian Anderson Jr.: 8+,no Moussa Diabat\u00e9: 4+,no Naz Reid: 6+,no Aaron Gordon: 6+,no Cameron Johnson: 6+,no Anfernee Simons: 4+,no Jabari Walker: 4+,no Kentavious Caldwell-Pope: 6+,no Luguentz Dort: 4+,no Aaron Nesmith: 6+,no Ivica Zubac: 6+,no Kelly Oubre Jr.: 4+,no Obi Toppin: 4+,no Matisse Thybulle: 4+,no Sandro Mamukelashvili: 4+,no Walker Kessler: 4+,no Ziaire Williams: 4+,no Duncan Robinson: 4+,no John Collins: 4+,no Brook Lopez: 4+,no Derrick Jones Jr.: 4+,no Rudy Gobert: 4+,no Trey Lyles: 4+,no Kyle Kuzma: 6+,no Kel'el Ware: 4+,no Landry Shamet: 4+,no OG Anunoby: 4+,no Max Christie: 4+,no P.J. Washington: 4+,no Santi Aldama: 4+,no Zaccharie Risacher: 4+,no Goga Bitadze: 4+,no De'Andre Hunter: 4+,no Keegan Murray: 4+,no Allen Graves: 4+,no Jakob Poeltl: 6+,no Ja'Kobe Walter: 6+,yes Day'Ron Sharpe: 5+,yes Egor D\u00ebmin: 5+,yes Neemias Queta: 5+,yes Moussa Diabat\u00e9: 5+,yes Jabari Walker: 5+,yes Luguentz Dort: 5+,yes Obi Toppin: 5+,no Bryce McGowens: 20+,yes Isaiah Stewart: 5+,yes Jaylen Wells: 5+,yes Brook Lopez: 5+,yes Landry Shamet: 5+,yes Maxime Raynaud: 5+,yes Precious Achiuwa: 5+,yes Keldon Johnson: 5+",
+        "volume": 5000.0,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026K5GSO4XAUSAZLEXH",
         "category": "Exotics"
       }
     },
     {
-      "date": "2026-12-01",
-      "topic": "Business/Economy",
-      "volume1mo": 1666.01,
-      "share_pct": 1.537933937548809,
-      "event_count": 5,
+      "date": "2026-12-02",
+      "topic": "Tech & Science",
+      "volume1mo": 21475.25,
+      "share_pct": 18.695392786282763,
+      "event_count": 13,
       "example": {
-        "title": "yes Luciano Emanuel Ambrogi,yes Lucas Andrade Da Silva,yes Javier Barranco Cosano,yes Matias Soto,yes Lorenzo Claverie,yes Ivan Dreycopp,yes Igor Marcondes,yes Franco Agamenone,yes Federico Agustin Gomez,yes Felipe Meligeni Alves,yes Nicolas Kicker,yes Tomas Farjat,yes Miguel Tobon,yes Pedro Sakamoto,yes Lucio Ratti,yes Alessio Vasquez,yes Gonzalo Villanueva,yes Ryan Peniston,yes Pavlos Tsitsipas,yes Nicolas Zanellato,yes Yuliana Lizarazo,yes Andrea Ocampo,yes Ava Catanzarite,yes Varvara Lepchenko,yes Tatjana Maria,yes Anastasia Zolotareva,yes Mell Elizabeth Reasco Gonzalez,yes Marie Vogt",
-        "volume": 1322.88,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026VRUHAYOIF4WAQEYS",
+        "title": "yes Paranaense,yes Flamengo,yes Santos,yes Atletico Nacional,yes Once Caldas,yes Over 0.5 1H goals scored,yes Both Teams To Score,yes Toluca wins by more than 1.5 goals,yes Reg Time: New England,yes Reg Time: San Jose,yes Reg Time: Saint Louis",
+        "volume": 12500.0,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026EG3KG25TJZD7AZDM",
+        "category": "Exotics"
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "topic": "Sports",
+      "volume1mo": 8897.91,
+      "share_pct": 7.74612274255216,
+      "event_count": 2,
+      "example": {
+        "title": "no Tie,no Tie,no Tie,yes Flamengo,no Tie,no Tie,no Tie,no Tie,yes Over 0.5 goals scored,yes Over 1.5 goals scored,yes Over 0.5 goals scored,yes Over 0.5 goals scored,yes Over 0.5 goals scored,yes Both Teams To Score,yes Both Teams To Score,yes Reg Time: New England,yes Reg Time: San Jose,yes Reg Time: Saint Louis",
+        "volume": 6724.0,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026HMWVJHXATPFTWM4I",
         "category": "Exotics"
       }
     }
   ],
   "topics_with_total": [
     {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "topic": "Unclassified",
-      "volume1mo": "86727.30000000",
-      "share_pct": "80.06005845",
-      "event_count": "105"
+      "volume1mo": "62470.75000000",
+      "share_pct": "54.38424274",
+      "event_count": "68"
     },
     {
-      "date": "2026-12-01",
-      "topic": "Tech & Science",
-      "volume1mo": "16035.18000000",
-      "share_pct": "14.80246068",
-      "event_count": "12"
-    },
-    {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "topic": "Geopolitics",
-      "volume1mo": "3899.31000000",
-      "share_pct": "3.59954693",
-      "event_count": "8"
+      "volume1mo": "22025.30000000",
+      "share_pct": "19.17424173",
+      "event_count": "14"
     },
     {
-      "date": "2026-12-01",
-      "topic": "Business/Economy",
-      "volume1mo": "1666.01000000",
-      "share_pct": "1.53793394",
-      "event_count": "5"
+      "date": "2026-12-02",
+      "topic": "Tech & Science",
+      "volume1mo": "21475.25000000",
+      "share_pct": "18.69539279",
+      "event_count": "13"
     },
     {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
+      "topic": "Sports",
+      "volume1mo": "8897.91000000",
+      "share_pct": "7.74612274",
+      "event_count": "2"
+    },
+    {
+      "date": "2026-12-02",
       "topic": "Total",
-      "volume1mo": "108327.80000000",
+      "volume1mo": "114869.21000000",
       "share_pct": "100.00000000",
-      "event_count": "130"
+      "event_count": "97"
     }
   ]
 }
