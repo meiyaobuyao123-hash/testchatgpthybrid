@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-04",
   "platform": "Kalshi",
   "metric_label": "\u7d2f\u8ba1\u6210\u4ea4\u91cf",
   "source": "https://api.elections.kalshi.com/trade-api/v2/markets",
@@ -9,99 +9,99 @@
     "metric": "volume_fp"
   },
   "rows_fetched": 5000,
-  "positive_rows": 97,
-  "sample_rows": 97,
-  "sum_volume1mo": 114869.21,
-  "last_event_volume1mo": 0.84,
+  "positive_rows": 141,
+  "sample_rows": 141,
+  "sum_volume1mo": 67369.37,
+  "last_event_volume1mo": 3.41,
   "topics": [
     {
-      "date": "2026-12-02",
+      "date": "2026-12-04",
       "topic": "Unclassified",
-      "volume1mo": 62470.75,
-      "share_pct": 54.38424274006933,
-      "event_count": 68,
+      "volume1mo": 56605.03999999999,
+      "share_pct": 84.0219227224479,
+      "event_count": 124,
       "example": {
-        "title": "yes Oklahoma City,yes Philadelphia,yes Los Angeles L,yes Detroit,yes Minnesota,yes New York,yes Dallas,yes Phoenix,yes San Antonio,yes Charleston,yes Samford,yes Notre Dame",
-        "volume": 6000.0,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026PVOI4QDYZWYRWZTV",
+        "title": "yes Jacopo Bilardo,yes Alejo Sanchez Quilez,yes Oleksii Krutykh,yes Ryan Peniston,yes Kilian Feldbausch,yes Filip Misolic,yes Luka Talan Lopatic,yes Over 0.5 goals scored,no Tie,no Tie,yes Over 0.5 goals scored,yes Over 0.5 goals scored,yes Over 0.5 goals scored,yes Over 0.5 goals scored,yes Over 0.5 goals scored,no Tie,yes Over 0.5 goals scored,yes Over 0.5 goals scored,yes Digvijay Pratap Singh,no Tie,no Tie,yes Over 0.5 goals scored,no Tie,no Tie,yes Over 0.5 goals scored,yes Reg Time: Over 0.5 goals scored,yes New Mexico,yes Boise St.,yes Nashville,yes Minnesota,yes New Jersey,yes New York R,no Tie,no Tie,no Tie,no Tie",
+        "volume": 5263.15,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026XNJBAU4XWFF2LSPD",
         "category": "Exotics"
       }
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-04",
       "topic": "Geopolitics",
-      "volume1mo": 22025.300000000003,
-      "share_pct": 19.17424173109574,
-      "event_count": 14,
+      "volume1mo": 6769.799999999999,
+      "share_pct": 10.048780328508341,
+      "event_count": 6,
       "example": {
-        "title": "no Keon Ellis: 4+,no Michael Porter Jr.: 6+,no Noah Clowney: 4+,no Bennett Stirtz: 4+,no Jared McCain: 4+,no Kenrich Williams: 4+,no Neemias Queta: 4+,no Christian Anderson Jr.: 8+,no Moussa Diabat\u00e9: 4+,no Naz Reid: 6+,no Aaron Gordon: 6+,no Cameron Johnson: 6+,no Anfernee Simons: 4+,no Jabari Walker: 4+,no Kentavious Caldwell-Pope: 6+,no Luguentz Dort: 4+,no Aaron Nesmith: 6+,no Ivica Zubac: 6+,no Kelly Oubre Jr.: 4+,no Obi Toppin: 4+,no Matisse Thybulle: 4+,no Sandro Mamukelashvili: 4+,no Walker Kessler: 4+,no Ziaire Williams: 4+,no Duncan Robinson: 4+,no John Collins: 4+,no Brook Lopez: 4+,no Derrick Jones Jr.: 4+,no Rudy Gobert: 4+,no Trey Lyles: 4+,no Kyle Kuzma: 6+,no Kel'el Ware: 4+,no Landry Shamet: 4+,no OG Anunoby: 4+,no Max Christie: 4+,no P.J. Washington: 4+,no Santi Aldama: 4+,no Zaccharie Risacher: 4+,no Goga Bitadze: 4+,no De'Andre Hunter: 4+,no Keegan Murray: 4+,no Allen Graves: 4+,no Jakob Poeltl: 6+,no Ja'Kobe Walter: 6+,yes Day'Ron Sharpe: 5+,yes Egor D\u00ebmin: 5+,yes Neemias Queta: 5+,yes Moussa Diabat\u00e9: 5+,yes Jabari Walker: 5+,yes Luguentz Dort: 5+,yes Obi Toppin: 5+,no Bryce McGowens: 20+,yes Isaiah Stewart: 5+,yes Jaylen Wells: 5+,yes Brook Lopez: 5+,yes Landry Shamet: 5+,yes Maxime Raynaud: 5+,yes Precious Achiuwa: 5+,yes Keldon Johnson: 5+",
-        "volume": 5000.0,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026K5GSO4XAUSAZLEXH",
+        "title": "yes Cleveland,yes Portland,yes Washington,yes Binghamton,yes UC San Diego,yes Cal State Northridge,yes Portland St.,yes Howard,yes Idaho,yes Idaho St.,yes Montana,yes Northern Illinois,yes UC Irvine,yes UC Santa Barbara,yes UT Rio Grande Valley,yes Utah Valley,yes Utah Tech,yes Wright St.,yes Southern Illinois",
+        "volume": 3213.15,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026Y6BJABNTX64WPQ63",
         "category": "Exotics"
       }
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-04",
       "topic": "Tech & Science",
-      "volume1mo": 21475.25,
-      "share_pct": 18.695392786282763,
-      "event_count": 13,
+      "volume1mo": 3856.6700000000005,
+      "share_pct": 5.724663893992181,
+      "event_count": 10,
       "example": {
-        "title": "yes Paranaense,yes Flamengo,yes Santos,yes Atletico Nacional,yes Once Caldas,yes Over 0.5 1H goals scored,yes Both Teams To Score,yes Toluca wins by more than 1.5 goals,yes Reg Time: New England,yes Reg Time: San Jose,yes Reg Time: Saint Louis",
-        "volume": 12500.0,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026EG3KG25TJZD7AZDM",
+        "title": "yes Deni Avdija: 25+,no Ja Morant: 20+,yes Ace Bailey: 15+,no Darryn Peterson: 20+,yes Keyonte George: 20+,no Donovan Clingan: 12+,yes Jaxson Hayes: 6+,yes Jusuf Nurki\u0107: 8+,yes Keyonte George: 4+",
+        "volume": 1960.78,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026SE4AVFWQI4REHZRJ",
         "category": "Exotics"
       }
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-04",
       "topic": "Sports",
-      "volume1mo": 8897.91,
-      "share_pct": 7.74612274255216,
-      "event_count": 2,
+      "volume1mo": 137.86,
+      "share_pct": 0.20463305505157614,
+      "event_count": 1,
       "example": {
-        "title": "no Tie,no Tie,no Tie,yes Flamengo,no Tie,no Tie,no Tie,no Tie,yes Over 0.5 goals scored,yes Over 1.5 goals scored,yes Over 0.5 goals scored,yes Over 0.5 goals scored,yes Over 0.5 goals scored,yes Both Teams To Score,yes Both Teams To Score,yes Reg Time: New England,yes Reg Time: San Jose,yes Reg Time: Saint Louis",
-        "volume": 6724.0,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026HMWVJHXATPFTWM4I",
+        "title": "yes Chicago wins by over 1.5 points,yes San Francisco wins by over 3.5 points",
+        "volume": 137.86,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026JUFCIVPSGRBCNHDV",
         "category": "Exotics"
       }
     }
   ],
   "topics_with_total": [
     {
-      "date": "2026-12-02",
+      "date": "2026-12-04",
       "topic": "Unclassified",
-      "volume1mo": "62470.75000000",
-      "share_pct": "54.38424274",
-      "event_count": "68"
+      "volume1mo": "56605.04000000",
+      "share_pct": "84.02192272",
+      "event_count": "124"
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-04",
       "topic": "Geopolitics",
-      "volume1mo": "22025.30000000",
-      "share_pct": "19.17424173",
-      "event_count": "14"
+      "volume1mo": "6769.80000000",
+      "share_pct": "10.04878033",
+      "event_count": "6"
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-04",
       "topic": "Tech & Science",
-      "volume1mo": "21475.25000000",
-      "share_pct": "18.69539279",
-      "event_count": "13"
+      "volume1mo": "3856.67000000",
+      "share_pct": "5.72466389",
+      "event_count": "10"
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-04",
       "topic": "Sports",
-      "volume1mo": "8897.91000000",
-      "share_pct": "7.74612274",
-      "event_count": "2"
+      "volume1mo": "137.86000000",
+      "share_pct": "0.20463306",
+      "event_count": "1"
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-04",
       "topic": "Total",
-      "volume1mo": "114869.21000000",
+      "volume1mo": "67369.37000000",
       "share_pct": "100.00000000",
-      "event_count": "97"
+      "event_count": "141"
     }
   ]
 }
