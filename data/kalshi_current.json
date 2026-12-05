@@ -1,0 +1,167 @@
+{
+  "as_of": "2026-12-05",
+  "platform": "Kalshi",
+  "metric_label": "\u7d2f\u8ba1\u6210\u4ea4\u91cf",
+  "source": "https://api.elections.kalshi.com/trade-api/v2/markets",
+  "params": {
+    "limit": 500,
+    "cursor": "paginated",
+    "metric": "volume_fp"
+  },
+  "rows_fetched": 5000,
+  "positive_rows": 113,
+  "sample_rows": 113,
+  "sum_volume1mo": 126595.36000000004,
+  "last_event_volume1mo": 10.29,
+  "topics": [
+    {
+      "date": "2026-12-05",
+      "topic": "Unclassified",
+      "volume1mo": 107825.47000000003,
+      "share_pct": 85.17331914850591,
+      "event_count": 92,
+      "example": {
+        "title": "no Tie,no Tie,no Tie,no Tie,no Tie,no Tie,no Tie,no Tie,no Tie,no Tie,no Tie,no Tie,no Tie,no Tie,no Tie,no Tie,no Tie,yes Reg Time: England,yes Reg Time: Netherlands,yes Reg Time: Norway,yes Reg Time: Sweden,no Tie,no Tie,no Tie,no Tie,no Tie,no Tie,no Tie,no Tie,no Tie,no Tie,no Tie,no Tie,no Tie,no Tie,no Tie,no Tie,no Tie",
+        "volume": 12500.0,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026XYUVC6LOBCMATVXE",
+        "category": "Exotics"
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "topic": "Tech & Science",
+      "volume1mo": 9198.859999999999,
+      "share_pct": 7.266348466484077,
+      "event_count": 9,
+      "example": {
+        "title": "yes Prairie View A&M,yes Montana St.,yes Indiana,yes Stephen F. Austin,yes Tarleton St.,yes South Dakota,yes Austin Peay,yes Georgia,yes Youngstown St.,yes Toledo,yes North Dakota,yes North Texas,yes Wake Forest,yes South Dakota St.,yes Army",
+        "volume": 7692.3,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026FH5WDVX6MT544LYO",
+        "category": "Exotics"
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "topic": "Business/Economy",
+      "volume1mo": 3400.1,
+      "share_pct": 2.685801438536135,
+      "event_count": 3,
+      "example": {
+        "title": "yes Aleshchev / Dolzhenkov,yes Barroso Campos / Perez Contri,yes Spadola / Vavassori,yes Daniel Jade,yes Thilo Behrmann,yes Odysseas Geladaris,yes Carles Hernandez,yes Madhwin Kamath,yes Ergi Kirkin,yes Bernardo Munk Mesa,yes Tiago Pereira,yes Kasra Rahmani,yes Orel Kimhi,yes Dominik Palan,yes Ali Yazdani,yes Aristarkh Safonov,yes Affelt / Dvorackova,yes Amiraghyan / Yesaian,yes Allen / Bayerlova,yes Bartone / Perapekhina,yes An Lin / Yodpetch,yes Aurora Corvi,yes Chelsea Fontenel,yes Federica Urgesi,yes Adelina Lacinova,yes Mariia Makarova,yes Seo Yun Choi,yes Connie Ma,yes Elina Nepliy,yes Yuliya Perapekhina,yes Sofia Camila Rojas,yes Martha Matoula,yes Sae Noguchi,yes Carla Vazquez Alcudia",
+        "volume": 2500.0,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026XA7O5EVTED3T7BFF",
+        "category": "Exotics"
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "topic": "Geopolitics",
+      "volume1mo": 2156.52,
+      "share_pct": 1.7034747561048045,
+      "event_count": 4,
+      "example": {
+        "title": "yes Derrick White: 15+,yes Daniss Jenkins: 20+,yes Cedric Coward: 10+,yes Ty Jerome: 15+,yes Deni Avdija: 20+,no Boston wins by over 7.5 points,no Portland wins by over 8.5 points,yes Indiana wins by over 6.5 points,yes Georgia wins by over 4.5 points,yes Miami (FL) wins by over 2.5 points",
+        "volume": 1145.71,
+        "event_ticker": "KXMVECROSSCATEGORY-S202652BJ6CIZY7LSFFJ3",
+        "category": "Exotics"
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "topic": "Crypto",
+      "volume1mo": 1875.0,
+      "share_pct": 1.4810969375180887,
+      "event_count": 1,
+      "example": {
+        "title": "no Target Price: $445.95,no Target Price: $45,147.50,yes Augsburg,yes Leverkusen,yes Leipzig,yes Union Berlin,no Target Price: $0.0463226,yes Bournemouth,yes Liverpool,no Target Price: $1,410.54,no Target Price: $59.4919,yes Barcelona,yes Vallecano,yes Santander,yes Villarreal,yes Monaco,yes Lille,yes Paris FC,no Target Price: $2.8499,yes Inter,yes Como,yes Napoli,no Target Price: $57.7597,no Target Price: $0.7549,no Target Price: $832.5055",
+        "volume": 1875.0,
+        "event_ticker": "KXMVECROSSCATEGORY-S20263EHDFSMR2XRPNTBS",
+        "category": "Exotics"
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "topic": "Culture",
+      "volume1mo": 1639.4099999999999,
+      "share_pct": 1.2950000695128159,
+      "event_count": 3,
+      "example": {
+        "title": "yes Kunitsyn / Seleznev,yes Spadola / Vavassori,yes Daniel Jade,yes Thilo Behrmann,yes Odysseas Geladaris,yes Alejandro Garcia Carbajal,yes Carles Hernandez,yes Ergi Kirkin,yes Alejandro Manzanera Pertusa,yes Tiago Pereira,yes Yannik Kelm,yes Orel Kimhi,yes Dominik Palan,yes Ali Yazdani,yes Aristarkh Safonov,yes Oscar Weightman,yes Chelsea Fontenel,yes Anna Petkovic,yes Mariia Makarova,yes Sofia Camila Rojas,yes Shiho Tsujioka,yes Carla Vazquez Alcudia",
+        "volume": 1428.57,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026ZFZGTBPVVWS7RUJB",
+        "category": "Exotics"
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "topic": "Sports",
+      "volume1mo": 500.0,
+      "share_pct": 0.394959183338157,
+      "event_count": 1,
+      "example": {
+        "title": "yes Leipzig,yes Rosenborg,yes Aston Villa,yes Bournemouth,yes Manchester City,yes Leeds United,no Manchester United,no Nottingham Forest,no Over 5.5 goals scored,yes Barcelona,yes Braga,yes SL Benfica,yes Porto",
+        "volume": 500.0,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026BOKUS7P67SBRP6FV",
+        "category": "Exotics"
+      }
+    }
+  ],
+  "topics_with_total": [
+    {
+      "date": "2026-12-05",
+      "topic": "Unclassified",
+      "volume1mo": "107825.47000000",
+      "share_pct": "85.17331915",
+      "event_count": "92"
+    },
+    {
+      "date": "2026-12-05",
+      "topic": "Tech & Science",
+      "volume1mo": "9198.86000000",
+      "share_pct": "7.26634847",
+      "event_count": "9"
+    },
+    {
+      "date": "2026-12-05",
+      "topic": "Business/Economy",
+      "volume1mo": "3400.10000000",
+      "share_pct": "2.68580144",
+      "event_count": "3"
+    },
+    {
+      "date": "2026-12-05",
+      "topic": "Geopolitics",
+      "volume1mo": "2156.52000000",
+      "share_pct": "1.70347476",
+      "event_count": "4"
+    },
+    {
+      "date": "2026-12-05",
+      "topic": "Crypto",
+      "volume1mo": "1875.00000000",
+      "share_pct": "1.48109694",
+      "event_count": "1"
+    },
+    {
+      "date": "2026-12-05",
+      "topic": "Culture",
+      "volume1mo": "1639.41000000",
+      "share_pct": "1.29500007",
+      "event_count": "3"
+    },
+    {
+      "date": "2026-12-05",
+      "topic": "Sports",
+      "volume1mo": "500.00000000",
+      "share_pct": "0.39495918",
+      "event_count": "1"
+    },
+    {
+      "date": "2026-12-05",
+      "topic": "Total",
+      "volume1mo": "126595.36000000",
+      "share_pct": "100.00000000",
+      "event_count": "113"
+    }
+  ]
+}
