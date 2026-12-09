@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "platform": "Kalshi",
   "metric_label": "\u7d2f\u8ba1\u6210\u4ea4\u91cf",
   "source": "https://api.elections.kalshi.com/trade-api/v2/markets",
@@ -9,139 +9,159 @@
     "metric": "volume_fp"
   },
   "rows_fetched": 5000,
-  "positive_rows": 197,
-  "sample_rows": 197,
-  "sum_volume1mo": 490367.34000000014,
-  "last_event_volume1mo": 0.62,
+  "positive_rows": 227,
+  "sample_rows": 227,
+  "sum_volume1mo": 422064.12999999983,
+  "last_event_volume1mo": 0.16,
   "topics": [
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "topic": "Unclassified",
-      "volume1mo": 262685.23000000016,
-      "share_pct": 53.56907130071104,
-      "event_count": 146,
+      "volume1mo": 260216.80999999988,
+      "share_pct": 61.65338191615572,
+      "event_count": 191,
       "example": {
-        "title": "yes Galatasaray,yes Tie,yes Barcelona,yes Bayern Munich,yes Leipzig,yes Napoli,yes Roma,yes Viking,yes Villarreal,yes Real Betis,yes Bodoe/Glimt,yes Shakhtar",
+        "title": "yes Lincoln,yes Bhayangkara Presisi Indonesia,yes Dewa United,yes Vallecano,yes Deportivo,yes Eibar,yes Granada,yes Dortmund,yes Real Betis,yes Slovan Bratislava",
         "volume": 25000.0,
-        "event_ticker": "KXMVECROSSCATEGORY-S20267L63UURWZYOF2LIR",
+        "event_ticker": "KXMVECROSSCATEGORY-S2026DG43OY6YFXULQ3U5",
         "category": "Exotics"
       }
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "topic": "Tech & Science",
-      "volume1mo": 167590.03999999998,
-      "share_pct": 34.17642781837794,
-      "event_count": 26,
+      "volume1mo": 137260.51999999996,
+      "share_pct": 32.52124742275541,
+      "event_count": 27,
       "example": {
-        "title": "yes Swansea,yes Wrexham,yes Over 1.5 goals scored,yes Over 1.5 goals scored,yes Over 1.5 goals scored,yes Over 1.5 goals scored,yes Over 1.5 goals scored,yes Galatasaray,yes Barcelona,yes Viking,yes Villarreal,yes Over 1.5 goals scored,yes Over 2.5 goals scored,yes Over 2.5 goals scored,yes Over 2.5 goals scored,yes Over 1.5 goals scored,yes Over 2.5 goals scored,yes Over 2.5 goals scored,yes Over 2.5 goals scored",
-        "volume": 151938.46,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026RCQN774A5Z3HVQ4P",
+        "title": "yes Marat Salbiev,yes Amine Jamji,yes Ammar Elamin,yes Sebastian Heinrich,yes Amaury Raynel,yes Matteo Sciahbasi,yes Oceane Babel / Amelie Justine Hejtmanek,yes Maria Sara Popa / Ilay Yoruk,yes Galena Krastenova,yes Anastasia Bertacchi,yes Sara Victoria Balan,yes Ela Nala Milic,yes Sandra Samir,yes Isabel Pascual Montalvo,yes Laima Vladson",
+        "volume": 71942.85,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026KHBSPL7VQ2XXP6CA",
         "category": "Exotics"
       }
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "topic": "Business/Economy",
-      "volume1mo": 37537.04,
-      "share_pct": 7.654881746406682,
-      "event_count": 19,
+      "volume1mo": 16108.89,
+      "share_pct": 3.8166925012082893,
+      "event_count": 3,
       "example": {
-        "title": "yes Felix Balshaw,yes Arthur Cazaux,yes Eduardo Ribeiro,yes Nino Ehrenschneider,yes Buvaysar Gadamauri,yes Johannus Monday,yes Giles Hussey,yes Michal Krajci,yes Paulo Andre Saraiva Dos Santos,yes Jonas Forejtek,yes Aidan McHugh,yes Oskari Paldanius,yes John Echeverria,yes Karl Friberg,yes Gabriel Debru,yes John Sperle,yes Filip Pieczonka,yes Fedor Altukhov,yes Pavel Skvortcov,yes Diogo Morais,yes Sidane Pontjodikromo,yes Tessa Johanna Brockmann,yes Nahjime Dho",
-        "volume": 16666.66,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026FDI3TX3SJPZLYC3X",
+        "title": "yes Riccardo Perin / Luca Potenza,yes Felix Balshaw,yes Carl Emil Overbeck,yes William Rejchtman Vinciguerra,yes Oliver Okonkwo,yes Franco Agamenone,yes Federico Cina,yes Rei Sakamoto",
+        "volume": 15000.0,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026ZE2ZYJYVDPEZVVTA",
         "category": "Exotics"
       }
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "topic": "Culture",
-      "volume1mo": 20421.95,
-      "share_pct": 4.164622790742955,
-      "event_count": 2,
+      "volume1mo": 4269.97,
+      "share_pct": 1.0116874892922083,
+      "event_count": 1,
       "example": {
-        "title": "yes Lucas Andrade Da Silva,yes Gilles Arnaud Bailly,yes Pedro Boscardin Dias,yes Arthur Cazaux,yes Eduardo Ribeiro,yes Joao Vitor Goncalves Ceolin,yes Santiago Rodriguez Taverna,yes Juan Pablo Ficovich,yes Buvaysar Gadamauri,yes Alvaro Guillen Meza,yes Gonzalo Villanueva,yes Nicolas Kicker,yes Alan Magadan,yes Jonas Forejtek,yes August Holmgren,yes John Echeverria,yes Gabriel Debru,yes Petr Brunclik,yes Mateus Alves,yes Yassine Dlimi,yes Walid Ahouda,yes Sofia Camila Rojas,yes Diletta Cherubini,yes Nahia Berecoechea,yes Anna Dvorackova,yes Alexandra Irina Anghel,yes Vitoria Zuccon,yes Jalen Johnson: 10+,yes Nickeil Alexander-Walker: 10+,yes Jayson Tatum: 20+,yes Paul George: 10+,yes Ty Jerome: 15+,yes Victor Wembanyama: 25+,yes Dubai Capitals",
-        "volume": 20408.16,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026TVOJCUN2F5TMU2R4",
+        "title": "yes Amaury Raynel,yes Oscar Weightman,yes Fabiola Marino",
+        "volume": 4269.97,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026T3X3VHUVCTXYCX6S",
         "category": "Exotics"
       }
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "topic": "Sports",
-      "volume1mo": 1706.3,
-      "share_pct": 0.34796363069367536,
+      "volume1mo": 3707.4700000000003,
+      "share_pct": 0.8784139035932768,
       "event_count": 2,
       "example": {
-        "title": "yes Giles Hussey,yes Michal Krajci,yes Oskari Paldanius,yes John Echeverria,yes John Sperle,yes Marko Retelj,yes Fedor Altukhov,yes Manuel Mazza,yes Gabriele Maria Noce,yes Carolina Gasparini,yes Sara Husar,yes Katarina Kujovic,yes Veronika Lebedeva,yes Diana-Ioana Simionescu",
-        "volume": 1136.36,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026YQKOJ5VD5ZTNFL6J",
+        "title": "yes Dominik Recek,yes Michigan wins by over 4.5 points,no BYU wins by over 10.5 points,yes Notre Dame",
+        "volume": 2040.81,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026DIORN4V5DELK644T",
         "category": "Exotics"
       }
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "topic": "Geopolitics",
-      "volume1mo": 426.78,
-      "share_pct": 0.08703271306771773,
+      "volume1mo": 358.83,
+      "share_pct": 0.08501788578906247,
       "event_count": 2,
       "example": {
-        "title": "yes Kingston Flemings: 6+,yes Derrick White: 6+,yes Isaiah Stewart: 6+,yes Stephon Castle: 6+",
-        "volume": 275.27,
-        "event_ticker": "KXMVECROSSCATEGORY-S202644KQ52PPE64V6OCV",
+        "title": "yes Pavel Lagutin,yes Tiago Pereira,yes Buvaysar Gadamauri,yes Oskari Paldanius,yes 1win,yes Marat Salbiev,yes Kris van Wyk,yes Amine Jamji,yes Oceane Babel / Amelie Justine Hejtmanek,yes Maria Sara Popa / Ilay Yoruk,yes Meritxell Teixido Garcia / Denise Valente,yes Galena Krastenova,yes Sara Victoria Balan,yes Astrid Lew Yan Foon,yes Singapore,yes Haryana Warriors,yes Nakatunya Men,yes England",
+        "volume": 215.98,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026VYXVEAVTNVMVIJ5X",
+        "category": "Exotics"
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "topic": "Crypto",
+      "volume1mo": 141.64,
+      "share_pct": 0.03355888120603853,
+      "event_count": 1,
+      "example": {
+        "title": "yes Southampton,yes Bhayangkara Presisi Indonesia,yes Bilbao,yes Sevilla,yes Both Teams To Score,yes Both Teams To Score,yes Both Teams To Score",
+        "volume": 141.64,
+        "event_ticker": "KXMVECROSSCATEGORY-S20263UET3VQXRPDZIVDM",
         "category": "Exotics"
       }
     }
   ],
   "topics_with_total": [
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "topic": "Unclassified",
-      "volume1mo": "262685.23000000",
-      "share_pct": "53.56907130",
-      "event_count": "146"
+      "volume1mo": "260216.81000000",
+      "share_pct": "61.65338192",
+      "event_count": "191"
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "topic": "Tech & Science",
-      "volume1mo": "167590.04000000",
-      "share_pct": "34.17642782",
-      "event_count": "26"
+      "volume1mo": "137260.52000000",
+      "share_pct": "32.52124742",
+      "event_count": "27"
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "topic": "Business/Economy",
-      "volume1mo": "37537.04000000",
-      "share_pct": "7.65488175",
-      "event_count": "19"
+      "volume1mo": "16108.89000000",
+      "share_pct": "3.81669250",
+      "event_count": "3"
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "topic": "Culture",
-      "volume1mo": "20421.95000000",
-      "share_pct": "4.16462279",
-      "event_count": "2"
+      "volume1mo": "4269.97000000",
+      "share_pct": "1.01168749",
+      "event_count": "1"
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "topic": "Sports",
-      "volume1mo": "1706.30000000",
-      "share_pct": "0.34796363",
+      "volume1mo": "3707.47000000",
+      "share_pct": "0.87841390",
       "event_count": "2"
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "topic": "Geopolitics",
-      "volume1mo": "426.78000000",
-      "share_pct": "0.08703271",
+      "volume1mo": "358.83000000",
+      "share_pct": "0.08501789",
       "event_count": "2"
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
+      "topic": "Crypto",
+      "volume1mo": "141.64000000",
+      "share_pct": "0.03355888",
+      "event_count": "1"
+    },
+    {
+      "date": "2026-12-09",
       "topic": "Total",
-      "volume1mo": "490367.34000000",
+      "volume1mo": "422064.13000000",
       "share_pct": "100.00000000",
-      "event_count": "197"
+      "event_count": "227"
     }
   ]
 }
