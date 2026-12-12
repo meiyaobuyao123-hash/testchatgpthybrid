@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-11T16:21:47.327217+00:00",
-  "as_of": "2026-12-11",
+  "updated_at": "2026-12-12T15:34:39.777473+00:00",
+  "as_of": "2026-12-12",
   "rows_fetched": 5000,
-  "positive_rows": 211,
-  "sample_rows": 211,
-  "sum_volume1mo": 277671.89999999997,
-  "last_event_volume1mo": 0.05,
+  "positive_rows": 83,
+  "sample_rows": 83,
+  "sum_volume1mo": 126711.64,
+  "last_event_volume1mo": 1.05,
   "metric_label": "\u7d2f\u8ba1\u6210\u4ea4\u91cf"
 }

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "platform": "Kalshi",
   "metric_label": "\u7d2f\u8ba1\u6210\u4ea4\u91cf",
   "source": "https://api.elections.kalshi.com/trade-api/v2/markets",
@@ -9,119 +9,79 @@
     "metric": "volume_fp"
   },
   "rows_fetched": 5000,
-  "positive_rows": 211,
-  "sample_rows": 211,
-  "sum_volume1mo": 277671.89999999997,
-  "last_event_volume1mo": 0.05,
+  "positive_rows": 83,
+  "sample_rows": 83,
+  "sum_volume1mo": 126711.64,
+  "last_event_volume1mo": 1.05,
   "topics": [
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "topic": "Unclassified",
-      "volume1mo": 194907.50999999998,
-      "share_pct": 70.1934585386566,
-      "event_count": 172,
+      "volume1mo": 122681.79999999999,
+      "share_pct": 96.81967655063102,
+      "event_count": 77,
       "example": {
-        "title": "yes Newcastle wins by more than 1.5 goals,yes Liverpool wins by more than 1.5 goals,yes Manchester City wins by more than 1.5 goals,yes Arsenal wins by more than 1.5 goals,yes Aston Villa wins by more than 1.5 goals,yes Manchester United wins by more than 1.5 goals,yes Tottenham wins by more than 1.5 goals",
-        "volume": 33333.33,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026RVGU5V6PR2BQQYDN",
+        "title": "yes FC K\u00f6ln,yes Elversberg,yes Stuttgart,no M\u00b4gladbach wins by more than 1.5 goals,yes Dortmund wins by more than 2.5 goals,yes Sheffield United,no Bristol City,no Millwall,no Blackpool,yes Wieczysta Krakow,yes Both Teams To Score,yes Brentford,no Leeds United,yes Newcastle wins by more than 1.5 goals,no Chelsea wins by more than 1.5 goals,yes Over 2.5 goals scored,no Sabadell,yes Both Teams To Score,no Santander,no Barcelona wins by more than 2.5 goals,no Tie,no Tie,yes Both Teams To Score,no Lens wins by more than 1.5 goals,no PSG wins by more than 2.5 goals,yes Over 2.5 goals scored,yes Al Nassr,no Al-Hazm wins by more than 1.5 goals,yes Tie,no Bologna,yes Galatasaray",
+        "volume": 51333.33,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026THTV7ZUUFFWI2DK6",
         "category": "Exotics"
       }
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "topic": "Geopolitics",
-      "volume1mo": 54536.60000000001,
-      "share_pct": 19.64066223481743,
-      "event_count": 11,
+      "volume1mo": 3748.49,
+      "share_pct": 2.958283864055425,
+      "event_count": 4,
       "example": {
-        "title": "yes Fighting Eagles Nagoya,yes Tryhoop Okayama,yes Niigata Albirex BB,yes Ehime Orange Vikings,yes Fukushima Firebonds,yes Petkim Spor Aliaga,yes Fenerbahce Istanbul,yes Bahcesehir Koleji,yes Karsiyaka Basket,yes Turk Telekom,yes Bursaspor,yes Besiktas JK,yes Dubai Basketball,yes Panathinaikos BC,yes Virtus Bologna,yes KK Partizan Belgrade,yes Nagoya Diamond Dolphins,yes Alvark Tokyo,yes Nagoya Diamond Dolphins,yes Shinshu Brave Warriors,yes Anyang Jungkwanjang Red Boosters,yes LG Sakers,yes Wonju DB Promy,yes Cairns Taipans,yes Melbourne United,yes Adelaide 36ers",
-        "volume": 20000.0,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026D3XTIYQTCTI2HKN3",
+        "title": "yes Arthur Cazaux,yes Pierre Delage,yes Jan Kumstat,yes Martin Landaluce,yes Jan Kumstat,yes Martin Landaluce,yes Brandon Miller: 1+,yes Grayson Allen: 1+,yes Jalen Brunson: 1+,yes Trae Young: 4+,yes Jalen Johnson: 15+,yes Ja Morant: 10+,yes Brandon Miller: 10+,yes Anthony Davis: 15+,yes Kyshawn George: 10+,yes Trae Young: 10+,yes Jamal Murray: 15+,yes Nikola Joki\u0107: 15+,yes Keyonte George: 10+,yes Lauri Markkanen: 10+,yes Donovan Mitchell: 15+,yes Stephen Curry: 20+,yes Yaxel Lendeborg: 10+,yes Cedric Coward: 10+,yes Tyler Herro: 15+,yes Dillon Brooks: 10+,yes Bam Adebayo: 10+,yes Giannis Antetokounmpo: 20+,yes Jalen Brunson: 20+,yes Karl-Anthony Towns: 15+,yes Desmond Bane: 10+,yes Franz Wagner: 15+,yes Joel Embiid: 15+,yes LeBron James: 10+,yes Tyrese Maxey: 15+,yes Donovan Clingan: 8+,yes Moussa Diabat\u00e9: 8+,yes Anthony Davis: 8+,yes Jarrett Allen: 6+,yes Rudy Gobert: 6+,yes Giannis Antetokounmpo: 8+,yes Karl-Anthony Towns: 8+,yes Joel Embiid: 6+,yes Chicago,yes Carolina,no Montreal wins by over 2.5 goals,no Boston wins by over 2.5 goals,no Vancouver wins by over 2.5 goals",
+        "volume": 1940.0,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026LUVGZFYWFDMKZDBS",
         "category": "Exotics"
       }
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "topic": "Tech & Science",
-      "volume1mo": 15538.659999999998,
-      "share_pct": 5.59605059064313,
-      "event_count": 18,
+      "volume1mo": 281.35,
+      "share_pct": 0.2220395853135513,
+      "event_count": 2,
       "example": {
-        "title": "yes KC Concepcion Jr.: 40+,yes Nico Collins: 40+,yes Amon-Ra St. Brown: 60+,yes Kenneth Walker III: 60+,yes Chuba Hubbard: 60+,yes Bucky Irving: 60+,yes Bijan Robinson: 1+,yes Jonah Coleman: 1+,yes Jonathan Taylor: 1+,yes Saquon Barkley: 1+,yes Kenneth Walker III: 1+,yes Christian McCaffrey: 1+,yes Derrick Henry: 1+,yes Bucky Irving: 1+,yes Tony Pollard: 1+",
-        "volume": 4995.23,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026NLOWAAYYW6YQBEJ6",
-        "category": "Exotics"
-      }
-    },
-    {
-      "date": "2026-12-11",
-      "topic": "Business/Economy",
-      "volume1mo": 6485.2699999999995,
-      "share_pct": 2.335587432505774,
-      "event_count": 5,
-      "example": {
-        "title": "yes Chicago,yes Carolina,yes Bo Nix: 150+,yes Geno Smith: 125+,yes C.J. Stroud: 175+,yes Jayden Daniels: 150+,yes Anthony Richardson Sr.: 100+,yes Joe Milton III: 150+,yes Bryce Young: 175+,yes Spencer Rattler: 125+,yes Garrett Wilson: 20+,yes Nico Collins: 25+,yes Stefon Diggs: 20+,yes DeVonta Smith: 30+,yes Travis Kelce: 15+,yes Tetairoa McMillan: 25+,yes Chris Olave: 20+,yes Jonah Coleman: 40+,yes Braelon Allen: 25+,yes Jacory Croskey-Merritt: 25+,yes Chuba Hubbard: 50+,yes Travis Etienne Jr.: 25+,yes Philadelphia,yes Carolina,yes Florida,yes Vegas,yes Over 2.5 goals scored,yes Over 2.5 goals scored,yes Over 2.5 goals scored,yes Over 2.5 goals scored,yes United Arab Emirates,no Al-Kholood,yes Mi Emirates,yes Perth Scorchers,yes Abu Dhabi Knight Riders,yes South Africa,yes Indonesia,yes Gulf Giants,yes Australia,yes New Zealand,yes West Indies,yes New Zealand",
-        "volume": 5000.0,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026OGT5UN2W2XJDGQ5P",
-        "category": "Exotics"
-      }
-    },
-    {
-      "date": "2026-12-11",
-      "topic": "Sports",
-      "volume1mo": 6203.86,
-      "share_pct": 2.2342412033770795,
-      "event_count": 5,
-      "example": {
-        "title": "yes Daniel de Jonge,yes Federico Agustin Gomez,yes Martin Landaluce,yes LGD Gaming,yes Natus Vincere,yes Nikita Mashtakov,yes Juan Bautista Torres,yes Margaux Rouvroy,yes Barbara Gatica,yes Kira Matushkina,yes Aran Teixido Garcia,yes G2 Esports,yes LOUD,yes Team Envy",
-        "volume": 5266.66,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026PP3OG7APQA32KJFB",
+        "title": "yes Donovan Mitchell: 15+,yes James Harden: 10+,yes Brandin Podziemski: 10+,yes Stephen Curry: 20+,yes Yaxel Lendeborg: 10+,yes Jaden McDaniels: 10+,yes Devin Booker: 20+,yes Dillon Brooks: 10+,yes Davion Mitchell: 10+,yes Giannis Antetokounmpo: 20+,yes Jalen Brunson: 20+,yes Karl-Anthony Towns: 15+",
+        "volume": 168.35,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026RFEIGHP5XGRIS2DB",
         "category": "Exotics"
       }
     }
   ],
   "topics_with_total": [
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "topic": "Unclassified",
-      "volume1mo": "194907.51000000",
-      "share_pct": "70.19345854",
-      "event_count": "172"
+      "volume1mo": "122681.80000000",
+      "share_pct": "96.81967655",
+      "event_count": "77"
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "topic": "Geopolitics",
-      "volume1mo": "54536.60000000",
-      "share_pct": "19.64066223",
-      "event_count": "11"
+      "volume1mo": "3748.49000000",
+      "share_pct": "2.95828386",
+      "event_count": "4"
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "topic": "Tech & Science",
-      "volume1mo": "15538.66000000",
-      "share_pct": "5.59605059",
-      "event_count": "18"
+      "volume1mo": "281.35000000",
+      "share_pct": "0.22203959",
+      "event_count": "2"
     },
     {
-      "date": "2026-12-11",
-      "topic": "Business/Economy",
-      "volume1mo": "6485.27000000",
-      "share_pct": "2.33558743",
-      "event_count": "5"
-    },
-    {
-      "date": "2026-12-11",
-      "topic": "Sports",
-      "volume1mo": "6203.86000000",
-      "share_pct": "2.23424120",
-      "event_count": "5"
-    },
-    {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "topic": "Total",
-      "volume1mo": "277671.90000000",
+      "volume1mo": "126711.64000000",
       "share_pct": "100.00000000",
-      "event_count": "211"
+      "event_count": "83"
     }
   ]
 }
