@@ -1,0 +1,87 @@
+{
+  "as_of": "2026-12-12",
+  "platform": "Kalshi",
+  "metric_label": "\u7d2f\u8ba1\u6210\u4ea4\u91cf",
+  "source": "https://api.elections.kalshi.com/trade-api/v2/markets",
+  "params": {
+    "limit": 500,
+    "cursor": "paginated",
+    "metric": "volume_fp"
+  },
+  "rows_fetched": 5000,
+  "positive_rows": 83,
+  "sample_rows": 83,
+  "sum_volume1mo": 126711.64,
+  "last_event_volume1mo": 1.05,
+  "topics": [
+    {
+      "date": "2026-12-12",
+      "topic": "Unclassified",
+      "volume1mo": 122681.79999999999,
+      "share_pct": 96.81967655063102,
+      "event_count": 77,
+      "example": {
+        "title": "yes FC K\u00f6ln,yes Elversberg,yes Stuttgart,no M\u00b4gladbach wins by more than 1.5 goals,yes Dortmund wins by more than 2.5 goals,yes Sheffield United,no Bristol City,no Millwall,no Blackpool,yes Wieczysta Krakow,yes Both Teams To Score,yes Brentford,no Leeds United,yes Newcastle wins by more than 1.5 goals,no Chelsea wins by more than 1.5 goals,yes Over 2.5 goals scored,no Sabadell,yes Both Teams To Score,no Santander,no Barcelona wins by more than 2.5 goals,no Tie,no Tie,yes Both Teams To Score,no Lens wins by more than 1.5 goals,no PSG wins by more than 2.5 goals,yes Over 2.5 goals scored,yes Al Nassr,no Al-Hazm wins by more than 1.5 goals,yes Tie,no Bologna,yes Galatasaray",
+        "volume": 51333.33,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026THTV7ZUUFFWI2DK6",
+        "category": "Exotics"
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "Geopolitics",
+      "volume1mo": 3748.49,
+      "share_pct": 2.958283864055425,
+      "event_count": 4,
+      "example": {
+        "title": "yes Arthur Cazaux,yes Pierre Delage,yes Jan Kumstat,yes Martin Landaluce,yes Jan Kumstat,yes Martin Landaluce,yes Brandon Miller: 1+,yes Grayson Allen: 1+,yes Jalen Brunson: 1+,yes Trae Young: 4+,yes Jalen Johnson: 15+,yes Ja Morant: 10+,yes Brandon Miller: 10+,yes Anthony Davis: 15+,yes Kyshawn George: 10+,yes Trae Young: 10+,yes Jamal Murray: 15+,yes Nikola Joki\u0107: 15+,yes Keyonte George: 10+,yes Lauri Markkanen: 10+,yes Donovan Mitchell: 15+,yes Stephen Curry: 20+,yes Yaxel Lendeborg: 10+,yes Cedric Coward: 10+,yes Tyler Herro: 15+,yes Dillon Brooks: 10+,yes Bam Adebayo: 10+,yes Giannis Antetokounmpo: 20+,yes Jalen Brunson: 20+,yes Karl-Anthony Towns: 15+,yes Desmond Bane: 10+,yes Franz Wagner: 15+,yes Joel Embiid: 15+,yes LeBron James: 10+,yes Tyrese Maxey: 15+,yes Donovan Clingan: 8+,yes Moussa Diabat\u00e9: 8+,yes Anthony Davis: 8+,yes Jarrett Allen: 6+,yes Rudy Gobert: 6+,yes Giannis Antetokounmpo: 8+,yes Karl-Anthony Towns: 8+,yes Joel Embiid: 6+,yes Chicago,yes Carolina,no Montreal wins by over 2.5 goals,no Boston wins by over 2.5 goals,no Vancouver wins by over 2.5 goals",
+        "volume": 1940.0,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026LUVGZFYWFDMKZDBS",
+        "category": "Exotics"
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "Tech & Science",
+      "volume1mo": 281.35,
+      "share_pct": 0.2220395853135513,
+      "event_count": 2,
+      "example": {
+        "title": "yes Donovan Mitchell: 15+,yes James Harden: 10+,yes Brandin Podziemski: 10+,yes Stephen Curry: 20+,yes Yaxel Lendeborg: 10+,yes Jaden McDaniels: 10+,yes Devin Booker: 20+,yes Dillon Brooks: 10+,yes Davion Mitchell: 10+,yes Giannis Antetokounmpo: 20+,yes Jalen Brunson: 20+,yes Karl-Anthony Towns: 15+",
+        "volume": 168.35,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026RFEIGHP5XGRIS2DB",
+        "category": "Exotics"
+      }
+    }
+  ],
+  "topics_with_total": [
+    {
+      "date": "2026-12-12",
+      "topic": "Unclassified",
+      "volume1mo": "122681.80000000",
+      "share_pct": "96.81967655",
+      "event_count": "77"
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "Geopolitics",
+      "volume1mo": "3748.49000000",
+      "share_pct": "2.95828386",
+      "event_count": "4"
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "Tech & Science",
+      "volume1mo": "281.35000000",
+      "share_pct": "0.22203959",
+      "event_count": "2"
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "Total",
+      "volume1mo": "126711.64000000",
+      "share_pct": "100.00000000",
+      "event_count": "83"
+    }
+  ]
+}

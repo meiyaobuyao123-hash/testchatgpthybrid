@@ -1,0 +1,374 @@
+{
+  "as_of": "2026-12-12",
+  "platform": "Polymarket",
+  "metric_label": "\u8fd1 30 \u5929\u6210\u4ea4\u91cf",
+  "source": "https://gamma-api.polymarket.com/events",
+  "params": {
+    "order": "volume1mo",
+    "ascending": "false",
+    "limit": 20,
+    "offset": "0..1980"
+  },
+  "rows_fetched": 2000,
+  "sum_volume1mo": 17155450615.219383,
+  "last_event_volume1mo": 2254511.408622,
+  "topics": [
+    {
+      "date": "2026-12-12",
+      "topic": "Sports",
+      "volume1mo": 5818668585.383085,
+      "share_pct": 33.9173171016626,
+      "event_count": 1216,
+      "example": {
+        "title": "Big Game Champion 2026",
+        "volume1mo": 162843922.3865944,
+        "tags": [
+          [
+            "NFL Playoffs",
+            "nfl-playoffs"
+          ],
+          [
+            "Super Bowl",
+            "super-bowl"
+          ],
+          [
+            "Big Game",
+            "big-game"
+          ],
+          [
+            "Sports",
+            "sports"
+          ],
+          [
+            "NFL",
+            "nfl"
+          ],
+          [
+            "Cowboys vs Eagles",
+            "cowboys-vs-eagles"
+          ]
+        ]
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "Politics",
+      "volume1mo": 3766584249.7145147,
+      "share_pct": 21.955612441756593,
+      "event_count": 226,
+      "example": {
+        "title": "New York City Mayoral Election",
+        "volume1mo": 304055908.8795998,
+        "tags": [
+          [
+            "nyc",
+            "nyc"
+          ],
+          [
+            "NYC Mayor",
+            "nyc-mayor"
+          ],
+          [
+            "Macro Election 2",
+            "macro-election-2"
+          ],
+          [
+            "World Elections",
+            "world-elections"
+          ],
+          [
+            "mayor",
+            "mayor"
+          ],
+          [
+            "Politics",
+            "politics"
+          ],
+          [
+            "US Election",
+            "us-presidential-election"
+          ],
+          [
+            "Mayoral Elections",
+            "mayoral-elections"
+          ]
+        ]
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "Crypto",
+      "volume1mo": 2444170743.0967255,
+      "share_pct": 14.24719640373882,
+      "event_count": 303,
+      "example": {
+        "title": "What price will Bitcoin hit in 2025?",
+        "volume1mo": 118546584.85059871,
+        "tags": [
+          [
+            "Crypto",
+            "crypto"
+          ],
+          [
+            "Crypto Prices",
+            "crypto-prices"
+          ],
+          [
+            "Bitcoin",
+            "bitcoin"
+          ],
+          [
+            "Hit Price",
+            "hit-price"
+          ],
+          [
+            "Yearly",
+            "yearly"
+          ],
+          [
+            "Earn 5%",
+            "earn-4"
+          ]
+        ]
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "Business/Economy",
+      "volume1mo": 2145935613.7294497,
+      "share_pct": 12.508768564934647,
+      "event_count": 52,
+      "example": {
+        "title": "Fed decision in January?",
+        "volume1mo": 581627249.1208935,
+        "tags": [
+          [
+            "fomc",
+            "fomc"
+          ],
+          [
+            "Fed Rates",
+            "fed-rates"
+          ],
+          [
+            "Economy",
+            "economy"
+          ],
+          [
+            "Politics",
+            "politics"
+          ],
+          [
+            "Economic Policy",
+            "economic-policy"
+          ],
+          [
+            "Jerome Powell",
+            "jerome-powell"
+          ],
+          [
+            "Fed",
+            "fed"
+          ],
+          [
+            "Finance",
+            "finance"
+          ]
+        ]
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "Geopolitics",
+      "volume1mo": 1878507800.4721606,
+      "share_pct": 10.949918149078815,
+      "event_count": 128,
+      "example": {
+        "title": "US strikes Iran by...?",
+        "volume1mo": 516640404.2881326,
+        "tags": [
+          [
+            "Parent For Derivative",
+            "parent-for-derivative"
+          ],
+          [
+            "HFC",
+            "hfc"
+          ],
+          [
+            "Iran",
+            "iran"
+          ],
+          [
+            "Politics",
+            "politics"
+          ],
+          [
+            "Middle East",
+            "middle-east"
+          ],
+          [
+            "World",
+            "world"
+          ],
+          [
+            "Geopolitics",
+            "geopolitics"
+          ]
+        ]
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "Culture",
+      "volume1mo": 889443433.8447001,
+      "share_pct": 5.184611315634194,
+      "event_count": 46,
+      "example": {
+        "title": "Will Zelenskyy wear a suit before July?",
+        "volume1mo": 241831335.91530207,
+        "tags": [
+          [
+            "Celebrities",
+            "celebrities"
+          ]
+        ]
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "Tech & Science",
+      "volume1mo": 175904869.7258719,
+      "share_pct": 1.0253584920108054,
+      "event_count": 22,
+      "example": {
+        "title": "Which company has the best AI model end of January?",
+        "volume1mo": 28071074.73501301,
+        "tags": [
+          [
+            "Tech",
+            "tech"
+          ],
+          [
+            "Grok",
+            "grok"
+          ],
+          [
+            "AI",
+            "ai"
+          ],
+          [
+            "Gemini 3",
+            "gemini-3"
+          ],
+          [
+            "Big Tech",
+            "big-tech"
+          ],
+          [
+            "OpenAI",
+            "openai"
+          ]
+        ]
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "Unclassified",
+      "volume1mo": 36235319.252875,
+      "share_pct": 0.21121753118352365,
+      "event_count": 7,
+      "example": {
+        "title": "Next Prime Minister of the Netherlands",
+        "volume1mo": 13385759.522293,
+        "tags": [
+          [
+            "Global Elections",
+            "global-elections"
+          ],
+          [
+            "world affairs",
+            "world-affairs"
+          ],
+          [
+            "World",
+            "world"
+          ],
+          [
+            "Netherlands",
+            "netherlands"
+          ],
+          [
+            "Dutch Election",
+            "dutch-election"
+          ]
+        ]
+      }
+    }
+  ],
+  "topics_with_total": [
+    {
+      "date": "2026-12-12",
+      "topic": "Sports",
+      "volume1mo": "5818668585.38308525",
+      "share_pct": "33.91731710",
+      "event_count": "1216"
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "Politics",
+      "volume1mo": "3766584249.71451473",
+      "share_pct": "21.95561244",
+      "event_count": "226"
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "Crypto",
+      "volume1mo": "2444170743.09672546",
+      "share_pct": "14.24719640",
+      "event_count": "303"
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "Business/Economy",
+      "volume1mo": "2145935613.72944975",
+      "share_pct": "12.50876856",
+      "event_count": "52"
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "Geopolitics",
+      "volume1mo": "1878507800.47216058",
+      "share_pct": "10.94991815",
+      "event_count": "128"
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "Culture",
+      "volume1mo": "889443433.84470010",
+      "share_pct": "5.18461132",
+      "event_count": "46"
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "Tech & Science",
+      "volume1mo": "175904869.72587189",
+      "share_pct": "1.02535849",
+      "event_count": "22"
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "Unclassified",
+      "volume1mo": "36235319.25287500",
+      "share_pct": "0.21121753",
+      "event_count": "7"
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "Total",
+      "volume1mo": "17155450615.21938324",
+      "share_pct": "100.00000000",
+      "event_count": "2000"
+    }
+  ]
+}
