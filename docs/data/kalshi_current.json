@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-14",
   "platform": "Kalshi",
   "metric_label": "\u7d2f\u8ba1\u6210\u4ea4\u91cf",
   "source": "https://api.elections.kalshi.com/trade-api/v2/markets",
@@ -9,79 +9,119 @@
     "metric": "volume_fp"
   },
   "rows_fetched": 5000,
-  "positive_rows": 89,
-  "sample_rows": 89,
-  "sum_volume1mo": 91213.10000000003,
-  "last_event_volume1mo": 0.1,
+  "positive_rows": 161,
+  "sample_rows": 161,
+  "sum_volume1mo": 213943.58000000005,
+  "last_event_volume1mo": 0.01,
   "topics": [
     {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "topic": "Unclassified",
-      "volume1mo": 75732.13000000003,
-      "share_pct": 83.02769010153148,
-      "event_count": 71,
+      "volume1mo": 172888.14000000007,
+      "share_pct": 80.81015564944741,
+      "event_count": 110,
       "example": {
-        "title": "yes Tie,yes Tie,yes Tie,yes Tie,yes Tie,yes Tie,yes Tie,yes Fiorentina",
-        "volume": 16666.66,
-        "event_ticker": "KXMVECROSSCATEGORY-S202646JFY6JLVTHAEBQI",
+        "title": "yes Target Price: $47,156.58,yes Target Price: $1,467.43,yes Target Price: $62.7743,no Target Price: $57.7573,yes Target Price: $0.7775,yes Target Price: $703.3507",
+        "volume": 81666.66,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026GL54Z3VT4PTGHQQE",
         "category": "Exotics"
       }
     },
     {
-      "date": "2026-12-13",
-      "topic": "Tech & Science",
-      "volume1mo": 15393.719999999998,
-      "share_pct": 16.876654778754357,
-      "event_count": 16,
-      "example": {
-        "title": "yes Freiburg,yes Bayern Munich,yes Atletico,yes Lorient,yes Stade Rennais,yes Over 1.5 goals scored,yes Inter,yes Napoli,yes Parma Calcio",
-        "volume": 4545.45,
-        "event_ticker": "KXMVECROSSCATEGORY-S20263F5A6PTR4OZOUXHL",
-        "category": "Exotics"
-      }
-    },
-    {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "topic": "Geopolitics",
-      "volume1mo": 87.25,
-      "share_pct": 0.09565511971416382,
-      "event_count": 2,
+      "volume1mo": 26108.369999999995,
+      "share_pct": 12.203390258310154,
+      "event_count": 25,
       "example": {
-        "title": "yes Detroit wins by over 3.5 points,yes Detroit wins by over 2.5 points,yes Jared Goff: 200+,yes Cam Ward: 150+,yes Amon-Ra St. Brown: 50+,yes Carnell Tate: 40+,yes Cam Ward: 10+,yes Tony Pollard: 50+,yes Detroit wins by over 6.5 points",
-        "volume": 61.72,
-        "event_ticker": "KXMVECROSSCATEGORY-S20265QHQCFOB7WOUJVCD",
+        "title": "yes Sparta Prague,yes Al Ahly (EGY),yes Pyramids,yes 9+ corners,no Over 3.5 goals scored,yes 8+ corners,no Over 3.5 goals scored,yes SL Benfica,yes Stephen Curry: 25+,yes Zion Williamson: 25+,yes Julius Randle: 15+,yes Duncan Robinson: 10+,yes Stephen Curry: 15+,yes Ayo Dosunmu: 10+,yes Brandon Miller: 10+,yes Trevor Lawrence: 20+,yes Trevor Lawrence: 150+,yes Brenton Strange: 2+,yes Jakobi Meyers: 2+,yes DK Metcalf: 2+,yes Brenton Strange: 10+,yes Jakobi Meyers: 20+,yes DK Metcalf: 15+,yes Pat Freiermuth: 20+,yes Jaylen Warren: 40+,yes Tim Stutzle: 1+,yes Connor McDavid: 1+,yes Cale Makar: 1+,yes Will Smith: 1+,yes Over 1.5 goals scored,yes Over 1.5 goals scored,yes Besiktas",
+        "volume": 10000.0,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026YHCPZIYALLAKTRGS",
+        "category": "Exotics"
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "topic": "Tech & Science",
+      "volume1mo": 9756.709999999997,
+      "share_pct": 4.560412609717008,
+      "event_count": 15,
+      "example": {
+        "title": "yes Daniss Jenkins: 2+,yes Julius Randle: 4+,no Ausar Thompson: 10+,yes Julius Randle: 20+,yes Trey Murphy III: 15+,yes Ausar Thompson: 20+,no Isaiah Joe: 25+,yes Danny Wolf: 6+,no Ausar Thompson: 8+,no Daniss Jenkins: 4+,no Duncan Robinson: 4+,yes Day'Ron Sharpe: 2+,yes Ausar Thompson: 2+",
+        "volume": 5000.0,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026HKXGRLXW2J3T2G2C",
+        "category": "Exotics"
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "topic": "Business/Economy",
+      "volume1mo": 5165.46,
+      "share_pct": 2.4144029000543035,
+      "event_count": 10,
+      "example": {
+        "title": "yes Federico Arnaboldi,yes Valentin Basel,yes Lawrence Bataljin,yes Victor Bini,yes Millen Hurrion,yes Enzo Camargo Lima,yes Santiago Lora,yes Felipe de Dios,yes Bruno Fernandez,yes Juan Pablo Ficovich,yes Francisco Fontes D Amorim,yes Joao Goncalves,yes Fausto Tabacco,yes Samuel Heredia,yes Sergio Luis Hernandez Ramirez,yes Tomas Martinez,yes Yanaki Milev,yes Vladyslav Orlov,yes Gabriel Schenekenberg,yes Giorgio Tabacco,yes Federico Zeballos",
+        "volume": 1666.66,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026XL2YMUPLNK77TJRC",
+        "category": "Exotics"
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "topic": "Sports",
+      "volume1mo": 24.9,
+      "share_pct": 0.011638582471135611,
+      "event_count": 1,
+      "example": {
+        "title": "yes Svyatoslav Gulin,yes Vladyslav Orlov,yes Giorgio Tabacco,yes Liv Boulard,yes Lisa Pigato",
+        "volume": 24.9,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026HWCAYMH2IUUKR4DR",
         "category": "Exotics"
       }
     }
   ],
   "topics_with_total": [
     {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "topic": "Unclassified",
-      "volume1mo": "75732.13000000",
-      "share_pct": "83.02769010",
-      "event_count": "71"
+      "volume1mo": "172888.14000000",
+      "share_pct": "80.81015565",
+      "event_count": "110"
     },
     {
-      "date": "2026-12-13",
-      "topic": "Tech & Science",
-      "volume1mo": "15393.72000000",
-      "share_pct": "16.87665478",
-      "event_count": "16"
-    },
-    {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "topic": "Geopolitics",
-      "volume1mo": "87.25000000",
-      "share_pct": "0.09565512",
-      "event_count": "2"
+      "volume1mo": "26108.37000000",
+      "share_pct": "12.20339026",
+      "event_count": "25"
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
+      "topic": "Tech & Science",
+      "volume1mo": "9756.71000000",
+      "share_pct": "4.56041261",
+      "event_count": "15"
+    },
+    {
+      "date": "2026-12-14",
+      "topic": "Business/Economy",
+      "volume1mo": "5165.46000000",
+      "share_pct": "2.41440290",
+      "event_count": "10"
+    },
+    {
+      "date": "2026-12-14",
+      "topic": "Sports",
+      "volume1mo": "24.90000000",
+      "share_pct": "0.01163858",
+      "event_count": "1"
+    },
+    {
+      "date": "2026-12-14",
       "topic": "Total",
-      "volume1mo": "91213.10000000",
+      "volume1mo": "213943.58000000",
       "share_pct": "100.00000000",
-      "event_count": "89"
+      "event_count": "161"
     }
   ]
 }
