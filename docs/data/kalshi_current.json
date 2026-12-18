@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "platform": "Kalshi",
   "metric_label": "\u7d2f\u8ba1\u6210\u4ea4\u91cf",
   "source": "https://api.elections.kalshi.com/trade-api/v2/markets",
@@ -9,119 +9,119 @@
     "metric": "volume_fp"
   },
   "rows_fetched": 5000,
-  "positive_rows": 182,
-  "sample_rows": 182,
-  "sum_volume1mo": 190278.72,
-  "last_event_volume1mo": 0.26,
+  "positive_rows": 171,
+  "sample_rows": 171,
+  "sum_volume1mo": 163180.47000000012,
+  "last_event_volume1mo": 0.18,
   "topics": [
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": "Unclassified",
-      "volume1mo": 161944.77,
-      "share_pct": 85.109238699945,
-      "event_count": 160,
+      "volume1mo": 119831.4200000001,
+      "share_pct": 73.43490308613525,
+      "event_count": 137,
       "example": {
-        "title": "yes Over 1.5 goals scored,yes Manchester City,yes Arsenal,yes Over 1.5 goals scored,yes Over 1.5 goals scored,yes Over 1.5 goals scored,yes Over 1.5 goals scored,yes Barcelona,yes Real Madrid,yes Over 1.5 goals scored,yes Alabama,yes Texas,yes Tennessee,yes San Francisco,yes Seattle,yes Washington,yes Cincinnati,yes Los Angeles R,yes Denver,yes Green Bay,yes Tampa Bay,yes New York J,yes Kansas City,no Buffalo wins by over 10.5 points",
-        "volume": 52083.33,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026Y4Q4CZDP47RNX7E2",
+        "title": "yes Target Price: $432.37,yes Target Price: $44,874.96,no Target Price: $0.0457844,no Target Price: $1,431.07,no Target Price: $63.2522,no Target Price: $2.2598,yes Target Price: $55.7345,no Target Price: $0.7617,no Target Price: $645.4803",
+        "volume": 8333.33,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026II2MNWUI4III3EW2",
         "category": "Exotics"
       }
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
+      "topic": "Business/Economy",
+      "volume1mo": 25267.570000000007,
+      "share_pct": 15.484432665257057,
+      "event_count": 14,
+      "example": {
+        "title": "yes Marat Sharipov,yes Santiago De la Fuente,yes Luciano Emanuel Ambrogi,yes Luis Carlos Alvarez Valdes,yes Mateus Alves,yes Daniel Rincon,yes Stefano Travaglia,yes Giannicola Misasi,yes Ryan Peniston,yes Filip Cristian Jianu,yes Dragos Nicolae Madaras,yes Manuel Mazza,yes Nicolas Tepmahc,yes Oceane Babel,yes Emily Victoria Eigelsbach,yes Ekaterina Alexandrova,yes Greet Minnen",
+        "volume": 10101.01,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026QYC2EB6GDDBOW34I",
+        "category": "Exotics"
+      }
+    },
+    {
+      "date": "2026-12-18",
       "topic": "Tech & Science",
-      "volume1mo": 24873.380000000005,
-      "share_pct": 13.072076583235374,
-      "event_count": 18,
+      "volume1mo": 14769.510000000002,
+      "share_pct": 9.051027981473512,
+      "event_count": 15,
       "example": {
-        "title": "yes Valerio Aboian,yes Mateus Alves,yes Oriol Roca Batalla,yes Daniel Rincon,yes Gonzalo Villanueva,yes Fenerbahce Istanbul,yes BC Olympiakos Piraeus,yes Dewa United,yes Manuel Mazza,yes Enrico Baldisserri,yes Robin Bertrand,yes Lorenzo Carboni,yes Pavel Lagutin,yes Luca Potenza,yes Ryan Peniston,yes Nicolas Tepmahc,yes Matilde Paoletti,yes Andre Lukosiute,yes Hibah Shaikh,yes Barcelona,yes Sydney Kings,yes Alabama,yes Texas,yes Tennessee,yes South Dakota St.,yes Montana St.,yes Miami (FL),yes Texas St.,yes Georgia Southern,yes Oregon St.,yes Liberty,yes Murray St.,yes Pittsburgh,yes Florida,yes LSU,yes Indiana,yes Tulane,yes Stanford,yes Kansas St.,yes UC Santa Barbara,yes Louisville,yes Tennessee Tech,yes San Francisco,yes Seattle,yes Denver,yes Green Bay,yes Kansas City,yes Al Hilal,yes Ekaterina Alexandrova,yes Joanna Garland",
-        "volume": 9090.9,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026OTPOV2KT72CNIOF3",
+        "title": "yes Ognjen Milic,no Target Price: $432.37,yes Target Price: $63.2522,no Target Price: $2.2598,yes Target Price: $55.7345,yes Target Price: $0.7617,no Target Price: $645.4803",
+        "volume": 3636.36,
+        "event_ticker": "KXMVECROSSCATEGORY-S20264RUA25Z32YIL2EZG",
         "category": "Exotics"
       }
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
+      "topic": "Sports",
+      "volume1mo": 3120.0,
+      "share_pct": 1.9119935124589342,
+      "event_count": 3,
+      "example": {
+        "title": "yes Agusneta,yes Momo,yes Renzo Pantich,yes PSS Sleman,yes Phoenix,yes New Orleans,yes Boston,yes Alabama,yes Indiana,yes Texas,yes Tennessee,yes Denver,yes Green Bay,yes New York J,yes Khalil Shakir: 3+,yes Jaxon Smith-Njigba: 5+,yes Ja'Marr Chase: 6+,yes Isaiah Likely: 3+,yes Malik Nabers: 4+,no Over 73.5 points,yes Ottawa,yes San Jose,yes Inter,yes Fenerbahce,yes Gen.G Esports",
+        "volume": 3000.0,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026XGDVPEE2CDDQ3XVF",
+        "category": "Exotics"
+      }
+    },
+    {
+      "date": "2026-12-18",
       "topic": "Geopolitics",
-      "volume1mo": 1693.66,
-      "share_pct": 0.8900942785404484,
+      "volume1mo": 191.97,
+      "share_pct": 0.1176427546752377,
       "event_count": 2,
       "example": {
-        "title": "yes Dewa United,yes Makassar,yes Denver,yes Philadelphia,yes Portland,yes Oregon St.,yes Liberty,yes UC Davis,yes Murray St.,yes Manhattan,yes UAB,yes Howard,yes Houston Christian,yes Alabama St.,yes East Carolina,yes Stony Brook,yes Kansas City,yes Duquesne,yes North Carolina,yes Georgia,yes Lamar,yes East Texas A&M,yes Florida St.,yes Nicholls St.,yes Texas A&M,yes Al Hilal,yes Al-Ittihad",
-        "volume": 1666.66,
-        "event_ticker": "KXMVECROSSCATEGORY-S20264TT5XIXW3LDREXGR",
-        "category": "Exotics"
-      }
-    },
-    {
-      "date": "2026-12-17",
-      "topic": "Sports",
-      "volume1mo": 1052.63,
-      "share_pct": 0.553204267928647,
-      "event_count": 1,
-      "example": {
-        "title": "yes Aaron Wiggins: 3+,yes Nickeil Alexander-Walker: 4+,yes Jamal Murray: 2+,yes Nikola Joki\u0107: 2+,yes Jaylen Brown: 2+,yes LeBron James: 2+,yes Kelly Oubre Jr.: 2+,yes Deni Avdija: 3+",
-        "volume": 1052.63,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026RFKDLZSMVKJAZOJP",
-        "category": "Exotics"
-      }
-    },
-    {
-      "date": "2026-12-17",
-      "topic": "Business/Economy",
-      "volume1mo": 714.28,
-      "share_pct": 0.3753861703505258,
-      "event_count": 1,
-      "example": {
-        "title": "yes Dewa United,yes Francis Casey Alcantara / Yeongseok Jeong,yes Alexander Chang / Vignesh Gogineni,yes Noritaka Koizumi / Yua Taka,yes Vuk Radjenovic,yes Dragos Nicolae Madaras,yes Dragos Cazacu,yes Sasikumar Mukund,yes Antonio Marigliano,yes Zangar Nurlanuly,yes Nicolas Tepmahc,yes Gaeul Jang / Ha Yoon Son,yes Kaat Coppez,yes Thasaporn Naklo,yes Wonju DB Promy,yes Sydney Kings,yes Jersey,yes Italy,yes United Arab Emirates,yes Al Hilal,yes Al-Ittihad,yes Joanna Garland,yes Jenny Lim,yes Shuai Zhang",
-        "volume": 714.28,
-        "event_ticker": "KXMVECROSSCATEGORY-S20267R6ZJWOG2GLILPFA",
+        "title": "yes Green Bay,yes James Cook III: 1+,yes D'Andre Swift: 1+,yes Jaylen Warren: 1+,yes Chuba Hubbard: 1+,yes Jonathan Taylor: 1+,yes Christian Watson: 1+,yes Josh Jacobs: 1+",
+        "volume": 177.77,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026NZ4KJAG6HD53GZ2E",
         "category": "Exotics"
       }
     }
   ],
   "topics_with_total": [
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": "Unclassified",
-      "volume1mo": "161944.77000000",
-      "share_pct": "85.10923870",
-      "event_count": "160"
+      "volume1mo": "119831.42000000",
+      "share_pct": "73.43490309",
+      "event_count": "137"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
+      "topic": "Business/Economy",
+      "volume1mo": "25267.57000000",
+      "share_pct": "15.48443267",
+      "event_count": "14"
+    },
+    {
+      "date": "2026-12-18",
       "topic": "Tech & Science",
-      "volume1mo": "24873.38000000",
-      "share_pct": "13.07207658",
-      "event_count": "18"
+      "volume1mo": "14769.51000000",
+      "share_pct": "9.05102798",
+      "event_count": "15"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
+      "topic": "Sports",
+      "volume1mo": "3120.00000000",
+      "share_pct": "1.91199351",
+      "event_count": "3"
+    },
+    {
+      "date": "2026-12-18",
       "topic": "Geopolitics",
-      "volume1mo": "1693.66000000",
-      "share_pct": "0.89009428",
+      "volume1mo": "191.97000000",
+      "share_pct": "0.11764275",
       "event_count": "2"
     },
     {
-      "date": "2026-12-17",
-      "topic": "Sports",
-      "volume1mo": "1052.63000000",
-      "share_pct": "0.55320427",
-      "event_count": "1"
-    },
-    {
-      "date": "2026-12-17",
-      "topic": "Business/Economy",
-      "volume1mo": "714.28000000",
-      "share_pct": "0.37538617",
-      "event_count": "1"
-    },
-    {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "topic": "Total",
-      "volume1mo": "190278.72000000",
+      "volume1mo": "163180.47000000",
       "share_pct": "100.00000000",
-      "event_count": "182"
+      "event_count": "171"
     }
   ]
 }
