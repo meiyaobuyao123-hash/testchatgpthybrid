@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-20",
   "platform": "Kalshi",
   "metric_label": "\u7d2f\u8ba1\u6210\u4ea4\u91cf",
   "source": "https://api.elections.kalshi.com/trade-api/v2/markets",
@@ -9,119 +9,99 @@
     "metric": "volume_fp"
   },
   "rows_fetched": 5000,
-  "positive_rows": 157,
-  "sample_rows": 157,
-  "sum_volume1mo": 201762.23999999996,
-  "last_event_volume1mo": 0.01,
+  "positive_rows": 72,
+  "sample_rows": 72,
+  "sum_volume1mo": 59264.48,
+  "last_event_volume1mo": 0.17,
   "topics": [
     {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "topic": "Unclassified",
-      "volume1mo": 159772.15999999997,
-      "share_pct": 79.18833573616155,
-      "event_count": 120,
+      "volume1mo": 34143.030000000006,
+      "share_pct": 57.61128757056504,
+      "event_count": 51,
       "example": {
-        "title": "yes Tie,yes Tie,yes Tie,yes Mito H,yes Kobe,yes V-Varen",
-        "volume": 25660.0,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026YN5E2RI7J5WME6IJ",
+        "title": "yes Halifax,yes Arsenal,yes Brighton,yes Nottingham Forest,yes Feyenoord,yes Nijmegen,yes Real Madrid,yes Atletico,yes Vallecano,yes Both Teams To Score,yes Torino",
+        "volume": 4358.97,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026RA44IVIER76LCHZJ",
         "category": "Exotics"
       }
     },
     {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "topic": "Tech & Science",
-      "volume1mo": 37530.710000000014,
-      "share_pct": 18.60145386966363,
-      "event_count": 27,
+      "volume1mo": 13633.710000000001,
+      "share_pct": 23.00485889693118,
+      "event_count": 11,
       "example": {
-        "title": "yes Leverkusen,yes Mainz,yes Leipzig,yes Bournemouth,yes Brentford,yes Leeds United,yes Liverpool,yes Manchester City,yes Barcelona,yes Sevilla,yes Roma,yes Sassuolo,yes Torino,yes Basaksehir,yes Galatasaray",
-        "volume": 11111.11,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026R27DNORBDMAXGFGD",
+        "title": "yes Tetairoa McMillan: 1+,yes Tee Higgins: 1+,yes Jonathan Taylor: 2+,yes Christian Watson: 1+,yes Josh Jacobs: 1+",
+        "volume": 5181.34,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026V2RUNG23EUCNKQOF",
         "category": "Exotics"
       }
     },
     {
-      "date": "2026-12-19",
-      "topic": "Geopolitics",
-      "volume1mo": 3408.33,
-      "share_pct": 1.689280412429997,
-      "event_count": 4,
-      "example": {
-        "title": "yes Miami (OH),yes Akron,yes South Dakota,yes Louisville,yes Seton Hall,yes Kansas,yes St. Bonaventure,yes Penn,yes Murray St.,yes South Carolina,yes Syracuse,yes Tarleton St.,yes Tennessee Tech,yes Rhode Island,yes Cleveland St.,yes Michigan St.,yes Purdue,yes USC Upstate,yes South Dakota St.,yes SIU Edwardsville,yes Tulane,yes Vermont,yes Seton Hall,yes Wofford,yes Yale,yes Butler",
-        "volume": 1875.0,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026JOYMBYKMWER47W4A",
-        "category": "Exotics"
-      }
-    },
-    {
-      "date": "2026-12-19",
-      "topic": "Business/Economy",
-      "volume1mo": 602.1800000000001,
-      "share_pct": 0.29846020742037765,
-      "event_count": 3,
-      "example": {
-        "title": "yes Jake Delaney / Max Purcell,yes David Vega Hernandez / Kai Wehnelt,yes Nicolas Kicker,yes Ognjen Milic,yes Oriol Roca Batalla,yes Marat Sharipov,yes Gabriel Debru,yes Stefano Travaglia,yes Alexander Chang / Vignesh Gogineni,yes Adrian Constantin / Dragos Nicolae Madaras,yes Iannis Miletich / Federico Valle,yes Maximilian Marterer,yes Nikita Belozertsev,yes Filip Cristian Jianu,yes Mayuka Aikawa / Haruna Arakawa,yes Elina Nepliy / Sevil Yuldasheva,yes Thasaporn Naklo,yes Oceane Babel,yes Maria Sara Popa",
-        "volume": 522.22,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026WBWYBX7CE33NGBDF",
-        "category": "Exotics"
-      }
-    },
-    {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "topic": "Sports",
-      "volume1mo": 448.86,
-      "share_pct": 0.22246977432447226,
+      "volume1mo": 6691.57,
+      "share_pct": 11.29102963528913,
       "event_count": 3,
       "example": {
-        "title": "yes Rizing Zephyr Fukuoka,yes Kumamoto Volters,yes Tryhoop Okayama,yes Kagoshima Rebnise,yes The Saitama Broncos,yes Fukui Blowinds,yes Tokyo Hachioji Bee Trains,yes Koshigaya Alphas,yes Tachikawa Dice,yes Tokushima Gambarous,yes Fighting Eagles Nagoya,yes Yokohama Excellence,yes Kyoto Hannaryz,yes Hiroshima Dragonflies,yes Shiga Lakestars,yes Ibaraki Robots,yes Gunma Crane Thunders,yes Sendai 89Ers,yes Ryukyu Golden Kings Okinawa,yes Seoul SK Knights,yes KT Sonicboom,yes Adelaide 36ers,yes Sydney Kings",
-        "volume": 250.0,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026X6IGTMHXTNRBYXAA",
+        "title": "yes Oriol Roca Batalla,yes Oriol Roca Batalla,yes Tokyo Hachioji Bee Trains,yes Koshigaya Alphas,yes Kumamoto Volters,yes Veltex Shizuoka,yes The Saitama Broncos,yes Yokohama Excellence,yes Abu Kamoko,yes Jerry Lartey,yes Samuel Takyi,yes Bayern,yes Fenerbahce Istanbul,yes Fed maintains rate,yes 7,325 or above,yes Filip Cristian Jianu,yes Chiba Jets Funabashi,yes Kyoto Hannaryz,yes Levanga Hokkaido,yes Nagasaki Velca,yes Hiroshima Dragonflies,yes Shiga Lakestars,yes Ibaraki Robots,yes Sun Rockers Shibuya,yes Shimane Susanoo Magic,yes Anyang Jungkwanjang Red Boosters,yes Goyang Skygunners,yes KT Sonicboom,yes 27,950 or above,yes Houston,yes Memphis,yes Brooklyn,yes Cairns Taipans,yes Appalachian St.,yes Texas St.,yes Rutgers,yes Boston College,yes USC,yes Eastern Washington,yes North Dakota St.,yes New York G,yes Tampa Bay,yes Ottawa,yes Philadelphia,yes Jersey,yes Namibia,yes Canada,yes Gen.G Esports,yes Nongshim RedForce,yes Australia,yes Joanna Garland",
+        "volume": 6550.0,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026JT2YMLVMCF6AS2Y7",
+        "category": "Exotics"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "topic": "Geopolitics",
+      "volume1mo": 4796.17,
+      "share_pct": 8.092823897214656,
+      "event_count": 7,
+      "example": {
+        "title": "yes Arsenal,yes Real Madrid,yes Boston,yes Houston,yes Memphis,yes Miami,yes San Antonio,yes Cleveland,yes Kevin Durant: 25+,yes Donovan Mitchell: 30+,yes Anthony Davis: 30+,yes Washington,yes Cincinnati,yes Los Angeles R,yes Denver,yes Houston,yes Green Bay,yes Tampa Bay,yes Dak Prescott: 175+,yes Jared Goff: 175+,yes Kirk Cousins: 175+,yes Cam Ward: 175+,yes C.J. Stroud: 175+,yes Tetairoa McMillan: 30+,yes Ja'Marr Chase: 50+,yes Amon-Ra St. Brown: 40+,yes Justin Jefferson: 50+,yes Nico Collins: 30+,yes Kyren Williams: 20+,yes Sean Tucker: 30+,yes Ottawa,yes Colorado",
+        "volume": 3000.0,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026AWESZLZCY6I45NRQ",
         "category": "Exotics"
       }
     }
   ],
   "topics_with_total": [
     {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "topic": "Unclassified",
-      "volume1mo": "159772.16000000",
-      "share_pct": "79.18833574",
-      "event_count": "120"
+      "volume1mo": "34143.03000000",
+      "share_pct": "57.61128757",
+      "event_count": "51"
     },
     {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "topic": "Tech & Science",
-      "volume1mo": "37530.71000000",
-      "share_pct": "18.60145387",
-      "event_count": "27"
+      "volume1mo": "13633.71000000",
+      "share_pct": "23.00485890",
+      "event_count": "11"
     },
     {
-      "date": "2026-12-19",
-      "topic": "Geopolitics",
-      "volume1mo": "3408.33000000",
-      "share_pct": "1.68928041",
-      "event_count": "4"
-    },
-    {
-      "date": "2026-12-19",
-      "topic": "Business/Economy",
-      "volume1mo": "602.18000000",
-      "share_pct": "0.29846021",
-      "event_count": "3"
-    },
-    {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "topic": "Sports",
-      "volume1mo": "448.86000000",
-      "share_pct": "0.22246977",
+      "volume1mo": "6691.57000000",
+      "share_pct": "11.29102964",
       "event_count": "3"
     },
     {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
+      "topic": "Geopolitics",
+      "volume1mo": "4796.17000000",
+      "share_pct": "8.09282390",
+      "event_count": "7"
+    },
+    {
+      "date": "2026-12-20",
       "topic": "Total",
-      "volume1mo": "201762.24000000",
+      "volume1mo": "59264.48000000",
       "share_pct": "100.00000000",
-      "event_count": "157"
+      "event_count": "72"
     }
   ]
 }
