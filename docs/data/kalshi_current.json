@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "platform": "Kalshi",
   "metric_label": "\u7d2f\u8ba1\u6210\u4ea4\u91cf",
   "source": "https://api.elections.kalshi.com/trade-api/v2/markets",
@@ -9,119 +9,119 @@
     "metric": "volume_fp"
   },
   "rows_fetched": 5000,
-  "positive_rows": 284,
-  "sample_rows": 284,
-  "sum_volume1mo": 307803.36999999994,
-  "last_event_volume1mo": 0.28,
+  "positive_rows": 203,
+  "sample_rows": 203,
+  "sum_volume1mo": 247430.61999999994,
+  "last_event_volume1mo": 0.06,
   "topics": [
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "topic": "Unclassified",
-      "volume1mo": 247670.86999999994,
-      "share_pct": 80.46398907198449,
-      "event_count": 233,
+      "volume1mo": 147890.08,
+      "share_pct": 59.77032268682025,
+      "event_count": 143,
       "example": {
-        "title": "yes Over 0.5 goals scored,yes Over 0.5 goals scored,no Hull City,no Newcastle,no Crystal Palace,yes Over 0.5 goals scored,no Arema FC,yes Denver,yes Boston,yes Minnesota,yes Philadelphia,yes Memphis,yes Portland,yes Jalen Brunson: 15+,yes Karl-Anthony Towns: 10+,yes UNLV,yes Tulane,yes Houston,yes Buffalo,yes Chicago,yes Cincinnati,yes Minnesota,yes Los Angeles C,yes Detroit,yes Cincinnati,yes Kansas City,yes Buffalo,yes Cleveland,yes Minnesota,yes San Francisco,yes C.J. Stroud: 150+,yes James Cook III: 60+",
-        "volume": 49740.0,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026V3O3V3PE7JKIGITV",
+        "title": "yes Target Price: $465.74,no Target Price: $49,457.37,no Target Price: $70.3340,no Target Price: $2.2438",
+        "volume": 40000.0,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026CJYKOWUQTPYDSHIN",
         "category": "Exotics"
       }
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "topic": "Tech & Science",
-      "volume1mo": 54092.250000000015,
-      "share_pct": 17.5736380014293,
-      "event_count": 45,
+      "volume1mo": 95670.98999999998,
+      "share_pct": 38.66578437220098,
+      "event_count": 54,
       "example": {
-        "title": "yes Cagan Efe Tufekci / Aril Kayra Tuna,yes Heorhii Shylov / Daniil Stepanov,yes Evan Galea / Jip Langerhuizen,yes Alexander Gschiel,yes Matteo Mura,yes Daniil Stepanov,yes Roman Sancilio,yes Vaidehee Chaudhari",
-        "volume": 25000.0,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026ONT63HQZW22VPQFV",
+        "title": "yes San Antonio,yes Jamal Murray: 15+,yes Jayson Tatum: 20+,yes Tyrese Maxey: 20+,yes Victor Wembanyama: 25+,yes Giannis Antetokounmpo: 8+,yes Victor Wembanyama: 8+,yes Buffalo,yes Josh Allen: 20+,yes James Cook III: 60+,yes Jonah Coleman: 50+,yes RJ Harvey: 10+,yes D'Andre Swift: 30+,yes Kyle Monangai: 25+,yes Josh Jacobs: 30+,yes Blake Corum: 40+,yes Kyren Williams: 10+,yes Emanuel Wilson: 40+,yes Samaje Perine: 10+,yes Aaron Jones Sr.: 30+,yes Jordan Mason: 20+,yes Jacory Croskey-Merritt: 30+,yes Jayden Daniels: 10+,yes James Cook III: 1+,yes Jonah Coleman: 1+,yes D'Andre Swift: 1+,yes Christian Watson: 1+,yes Blake Corum: 1+,yes Jaxon Smith-Njigba: 1+,yes Ja'Marr Chase: 1+,yes Justin Jefferson: 1+",
+        "volume": 22222.22,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026AGKYZOJLBEYJWDDJ",
         "category": "Exotics"
       }
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "topic": "Sports",
-      "volume1mo": 3448.27,
-      "share_pct": 1.1202833809129513,
-      "event_count": 1,
-      "example": {
-        "title": "yes Denver,yes Minnesota,yes Philadelphia,yes San Antonio,no Boston wins by over 15.5 points,yes Philadelphia,yes Buffalo,yes Chicago,yes Los Angeles R",
-        "volume": 3448.27,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026NCOGHXZYSJSSVXVC",
-        "category": "Exotics"
-      }
-    },
-    {
-      "date": "2026-12-24",
-      "topic": "Geopolitics",
-      "volume1mo": 2544.93,
-      "share_pct": 0.8268038130966533,
+      "volume1mo": 2850.5099999999998,
+      "share_pct": 1.1520441568630433,
       "event_count": 4,
       "example": {
-        "title": "yes Aleksa Ciric / Nikola Jovic,yes Alexander Gschiel / Aleksandrs Sotikovs,yes Mikhail Fufygin / Gokberk Saritas,yes Vuk Radjenovic / Ali Yazdani,yes Volodymyr Iakubenko,yes Nikita Mashtakov,yes Arda Azkara,yes Filip Cristian Jianu,yes Dragos Nicolae Madaras,yes Dmitry Popko,yes Heorhii Shylov,yes Riccardo Di Vita,yes Ali Yazdani,yes Ekaterina Agureeva / Ustiniya Lekomtseva,yes Kamilla Bartone / Victoria Milovanova,yes Dalila Jakupovic / Ekaterina Yashina,yes Reina Goto / Hiroko Kuwata,yes Andreea Prisacariu / Beatris Spasova,yes Shrivalli Rashmikaa Bhamidipaty / Vaidehee Chaudhari,yes Ilay Yoruk,yes Sara Victoria Balan,yes Zuzanna Bednarz,yes Duru Soke,yes Anna Snigireva,yes Adelina Lacinova,yes Arina Arifullina,yes Lucie Pawlak,yes Andreea Prisacariu,yes Doga Turkmen,yes Franziska Sziedat,yes Fortune,yes Acme,yes Azad Jammu & Kashmir Jaguars,yes Rawalpindi Rams,yes Peshawar Markhors,yes Lahore Eagles,yes India,yes Big Bear,yes Lioness Legends",
-        "volume": 2500.0,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026EY6B6S62JXJUKB65",
+        "title": "yes Los Angeles L,yes Over 239.5 points,yes Buffalo wins by over 7.5 points,yes Chicago wins by over 10.5 points,yes Seattle wins by over 10.5 points",
+        "volume": 2173.91,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026RZR4A3EBJXO3PHV7",
         "category": "Exotics"
       }
     },
     {
-      "date": "2026-12-24",
-      "topic": "Business/Economy",
-      "volume1mo": 47.05,
-      "share_pct": 0.015285732576612143,
+      "date": "2026-12-25",
+      "topic": "Geopolitics",
+      "volume1mo": 1007.46,
+      "share_pct": 0.4071686842962283,
       "event_count": 1,
       "example": {
-        "title": "yes Target Price: $457.05,yes Target Price: $47,698.76,yes Target Price: $0.0499104,yes Target Price: $1,542.41,yes Target price: 1.27689,yes Target Price: $3,649.83,yes Target Price: $69.2541,no Target Price: $3.13556,yes Target Price: $2.2200,yes Target Price: $59.5675,no Target price: 161.906,yes Target Price: $80.69,yes Target Price: $0.7850,yes Target Price: $724.2836",
-        "volume": 47.05,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026XYIQDCIGDPLCTZBU",
+        "title": "no Caleb Williams: 27+,yes Bryce Young: 175+,no Shedeur Sanders: 250+,yes Brock Purdy: 200+,yes Cam Ward: 175+,yes Rome Odunze: 3+,no Jaylen Waddle: 70+,yes Rome Odunze: 25+,yes Harold Fannin Jr.: 30+,yes Caleb Douglas: 20+,yes Hunter Henry: 10+,yes Ashton Jeanty: 10+,yes D'Andre Swift: 9+,yes Kyren Williams: 4+,yes Josh Allen: 20+,yes D'Andre Swift: 25+,no Kyle Monangai: 80+,yes Blake Corum: 40+,yes Kyren Williams: 10+,no Jayden Daniels: 50+",
+        "volume": 1007.46,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026RGTJ7YK5DNTQZTQG",
+        "category": "Exotics"
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "topic": "Business/Economy",
+      "volume1mo": 11.58,
+      "share_pct": 0.004680099819496877,
+      "event_count": 1,
+      "example": {
+        "title": "yes Nikola Joki\u0107,yes Karl-Anthony Towns,yes Jamal Murray: 1+,yes Victor Wembanyama: 40+,yes Jamal Murray: 15+,yes Nikola Joki\u0107: 15+,yes Jayson Tatum: 20+,yes Giannis Antetokounmpo: 20+,yes Ayo Dosunmu: 10+,yes Jaden McDaniels: 10+,yes Shai Gilgeous-Alexander: 25+,yes Austin Reaves: 20+,yes LeBron James: 10+,yes Jalen Brunson: 15+,yes Stephon Castle: 10+,yes Nikola Joki\u0107: 6+,yes Giannis Antetokounmpo: 8+",
+        "volume": 11.58,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026EHLIX53DBONKFEDF",
         "category": "Exotics"
       }
     }
   ],
   "topics_with_total": [
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "topic": "Unclassified",
-      "volume1mo": "247670.87000000",
-      "share_pct": "80.46398907",
-      "event_count": "233"
+      "volume1mo": "147890.08000000",
+      "share_pct": "59.77032269",
+      "event_count": "143"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "topic": "Tech & Science",
-      "volume1mo": "54092.25000000",
-      "share_pct": "17.57363800",
-      "event_count": "45"
+      "volume1mo": "95670.99000000",
+      "share_pct": "38.66578437",
+      "event_count": "54"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "topic": "Sports",
-      "volume1mo": "3448.27000000",
-      "share_pct": "1.12028338",
-      "event_count": "1"
-    },
-    {
-      "date": "2026-12-24",
-      "topic": "Geopolitics",
-      "volume1mo": "2544.93000000",
-      "share_pct": "0.82680381",
+      "volume1mo": "2850.51000000",
+      "share_pct": "1.15204416",
       "event_count": "4"
     },
     {
-      "date": "2026-12-24",
-      "topic": "Business/Economy",
-      "volume1mo": "47.05000000",
-      "share_pct": "0.01528573",
+      "date": "2026-12-25",
+      "topic": "Geopolitics",
+      "volume1mo": "1007.46000000",
+      "share_pct": "0.40716868",
       "event_count": "1"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
+      "topic": "Business/Economy",
+      "volume1mo": "11.58000000",
+      "share_pct": "0.00468010",
+      "event_count": "1"
+    },
+    {
+      "date": "2026-12-25",
       "topic": "Total",
-      "volume1mo": "307803.37000000",
+      "volume1mo": "247430.62000000",
       "share_pct": "100.00000000",
-      "event_count": "284"
+      "event_count": "203"
     }
   ]
 }
