@@ -1,0 +1,127 @@
+{
+  "as_of": "2026-12-26",
+  "platform": "Kalshi",
+  "metric_label": "\u7d2f\u8ba1\u6210\u4ea4\u91cf",
+  "source": "https://api.elections.kalshi.com/trade-api/v2/markets",
+  "params": {
+    "limit": 500,
+    "cursor": "paginated",
+    "metric": "volume_fp"
+  },
+  "rows_fetched": 5000,
+  "positive_rows": 162,
+  "sample_rows": 162,
+  "sum_volume1mo": 393001.75,
+  "last_event_volume1mo": 0.58,
+  "topics": [
+    {
+      "date": "2026-12-26",
+      "topic": "Unclassified",
+      "volume1mo": 255322.81000000003,
+      "share_pct": 64.96734683751409,
+      "event_count": 130,
+      "example": {
+        "title": "yes Bolton,yes Southampton,yes West Bromwich,yes QPR,yes Stoke,yes Wolverhampton,yes Brighton,yes Liverpool,yes Manchester City,yes Atlanta,yes Detroit,yes Memphis,yes Dallas,yes Portland,yes Nickeil Alexander-Walker: 15+,yes Brandon Miller: 15+,yes Naz Reid: 10+,yes Pascal Siakam: 15+,yes Keyonte George: 15+,yes Cooper Flagg: 20+,yes Devin Booker: 20+,yes Deni Avdija: 15+,yes Ja Morant: 10+,yes Anthony Davis: 15+,yes North Carolina wins by over 2.5 points,yes James Madison wins by over 2.5 points,yes Joe Burrow: 1+,yes Kirk Cousins: 1+,yes Cincinnati wins by over 2.5 points,yes Minnesota wins by over 2.5 points",
+        "volume": 83333.33,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026YGESQP6PFR77SDFP",
+        "category": "Exotics"
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "topic": "Tech & Science",
+      "volume1mo": 78775.12999999998,
+      "share_pct": 20.04447308440738,
+      "event_count": 18,
+      "example": {
+        "title": "no Brook Lopez: 2+,yes Cooper Flagg: 2+,no Cooper Flagg: 10+,yes Deni Avdija: 6+,yes Trae Young: 8+,yes Deni Avdija: 25+,yes Ja Morant: 20+,yes Anthony Davis: 12+",
+        "volume": 43956.04,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026QIXVFKCYRRLL4AI2",
+        "category": "Exotics"
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "topic": "Geopolitics",
+      "volume1mo": 51266.170000000006,
+      "share_pct": 13.044768884616929,
+      "event_count": 11,
+      "example": {
+        "title": "yes Pyotr Nesterov,yes Dmitry Popko,yes Roan Jones,yes Nikita Mashtakov,yes Ella Seidel,yes Amarni Banks,yes Gala Ivanovic,yes Adelina Lacinova,yes Sara Victoria Balan,yes Atlanta,yes Detroit,yes Memphis,yes Phoenix,yes Portland,yes Cincinnati,yes Minnesota,yes Peshawar Panthers,yes Sydney Sixers,yes South Africa",
+        "volume": 47200.0,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026H5TD4W3ODFEYGOTL",
+        "category": "Exotics"
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "topic": "Sports",
+      "volume1mo": 5950.0,
+      "share_pct": 1.5139881692638775,
+      "event_count": 1,
+      "example": {
+        "title": "yes Bambitious Nara,yes Hiroshima Dragonflies,yes Yokohama B-Corsairs",
+        "volume": 5950.0,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026YUZBDAJKJCFPNPCV",
+        "category": "Exotics"
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "topic": "Business/Economy",
+      "volume1mo": 1687.64,
+      "share_pct": 0.42942302419772943,
+      "event_count": 2,
+      "example": {
+        "title": "yes Stockport,yes Sheffield Wednesday,yes Doncaster,yes Huddersfield,yes Leicester,yes Luton,yes Mansfield,yes Milton Keynes,yes Notts,yes Oxford United,yes Peterborough United,yes Reading,yes Celtic,yes Dundee FC,yes Falkirk,yes St. Johnstone,yes Rangers",
+        "volume": 1666.66,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026HGELOI5V3MVEJBNV",
+        "category": "Exotics"
+      }
+    }
+  ],
+  "topics_with_total": [
+    {
+      "date": "2026-12-26",
+      "topic": "Unclassified",
+      "volume1mo": "255322.81000000",
+      "share_pct": "64.96734684",
+      "event_count": "130"
+    },
+    {
+      "date": "2026-12-26",
+      "topic": "Tech & Science",
+      "volume1mo": "78775.13000000",
+      "share_pct": "20.04447308",
+      "event_count": "18"
+    },
+    {
+      "date": "2026-12-26",
+      "topic": "Geopolitics",
+      "volume1mo": "51266.17000000",
+      "share_pct": "13.04476888",
+      "event_count": "11"
+    },
+    {
+      "date": "2026-12-26",
+      "topic": "Sports",
+      "volume1mo": "5950.00000000",
+      "share_pct": "1.51398817",
+      "event_count": "1"
+    },
+    {
+      "date": "2026-12-26",
+      "topic": "Business/Economy",
+      "volume1mo": "1687.64000000",
+      "share_pct": "0.42942302",
+      "event_count": "2"
+    },
+    {
+      "date": "2026-12-26",
+      "topic": "Total",
+      "volume1mo": "393001.75000000",
+      "share_pct": "100.00000000",
+      "event_count": "162"
+    }
+  ]
+}
