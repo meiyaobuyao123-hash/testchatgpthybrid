@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "platform": "Kalshi",
   "metric_label": "\u7d2f\u8ba1\u6210\u4ea4\u91cf",
   "source": "https://api.elections.kalshi.com/trade-api/v2/markets",
@@ -9,119 +9,79 @@
     "metric": "volume_fp"
   },
   "rows_fetched": 5000,
-  "positive_rows": 154,
-  "sample_rows": 154,
-  "sum_volume1mo": 226501.56000000003,
-  "last_event_volume1mo": 0.03,
+  "positive_rows": 273,
+  "sample_rows": 273,
+  "sum_volume1mo": 368174.4699999999,
+  "last_event_volume1mo": 0.24,
   "topics": [
     {
-      "date": "2026-12-27",
-      "topic": "Tech & Science",
-      "volume1mo": 118596.34000000003,
-      "share_pct": 52.36005438549739,
-      "event_count": 30,
-      "example": {
-        "title": "yes Al Nassr,no Adelaide,no Tie,yes Genk,yes Gent,no St. Truidense,no Tie,no Enppi,yes Pyramids,yes Chelsea wins 1st Half,yes Both Teams To Score,yes 8+ corners,yes 7+ corners,yes Chelsea,yes Nottingham Forest: 4+,yes Over 2.5 goals scored,no Tie,yes Persib Bandung,no Tie,yes Heart of Midlothian,no L.R. Vicenza,no Cesena,no Ascoli,no Entella,no Tie,no Padova,no Tie,no Sampdoria,no Empoli",
-        "volume": 33333.33,
-        "event_ticker": "KXMVECROSSCATEGORY-S20265LCLMDYRUL44WO3J",
-        "category": "Exotics"
-      }
-    },
-    {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "topic": "Unclassified",
-      "volume1mo": 94389.26000000001,
-      "share_pct": 41.67267545530371,
-      "event_count": 107,
+      "volume1mo": 285381.47999999986,
+      "share_pct": 77.51256625697049,
+      "event_count": 217,
       "example": {
-        "title": "yes Saki Tange,yes Pyotr Nesterov,yes Victoria Milovanova,yes Amarni Banks,yes Houston,yes Houston,yes Houston,yes Amen Thompson: 15+,yes Kevin Durant: 20+,yes Tari Eason: 10+,yes Carolina,yes Baltimore",
-        "volume": 11627.9,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026IBL5F3JPCJMENEFK",
+        "title": "no Target price: 0.64849,no Target Price: $453.96,no Target Price: $88.59,no Target Price: $47,965.05,no Target Price: $5.45550,no Target Price: $0.0470385,no Target Price: $1,529.88,no Target price: 1.06799,no Target price: 1.27606,no Target Price: $3,595.37,no Target Price: $67.8825,no Target Price: $2.89674,no Target Price: $2.0915,no Target Price: $931.807,no Target Price: $1,379.567,no Target Price: $41.640,no Target Price: $58.4347,no Target price: 1.43537,no Target price: 162.670,no Target price: 19.91540,no Target Price: $81.35,no Target Price: $0.7678,no Target Price: $775.7324",
+        "volume": 108516.66,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026TWYXMGC5QGHJ23TI",
         "category": "Exotics"
       }
     },
     {
-      "date": "2026-12-27",
-      "topic": "Geopolitics",
-      "volume1mo": 9990.800000000001,
-      "share_pct": 4.410918847534648,
-      "event_count": 12,
+      "date": "2026-12-28",
+      "topic": "Tech & Science",
+      "volume1mo": 82183.24000000005,
+      "share_pct": 22.32181932658179,
+      "event_count": 55,
       "example": {
-        "title": "yes Bryce Young: 1+,yes Will Howard: 1+,yes Jacoby Brissett: 1+,yes Shedeur Sanders: 2+,yes Bryce Young: 225+,yes Will Howard: 200+,yes Jacoby Brissett: 175+,yes Shedeur Sanders: 250+,yes Jalen Coker: 25+,yes Tetairoa McMillan: 50+,yes DK Metcalf: 40+,yes Darnell Washington: 10+,yes Germie Bernard: 30+,yes Roman Wilson: 10+,yes Chuba Hubbard: 1+,yes Derrick Henry: 1+,yes Quinshon Judkins: 1+",
-        "volume": 2777.77,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026RR7WNJZWFWTE27VS",
+        "title": "yes Filip Cristian Jianu,yes Mandegar Farzami,yes Pooja Ingale,yes Hiroko Kuwata,yes Shihomi Li Xuan Leong,yes Anjali Rathi,yes Sandeepti Singh Rao,yes Swanika Roy,yes Prisha Nikhil Shinde,yes Maiko Uchijima,no Virginia Tech wins by over 7.5 points,no Duke wins by over 2.5 points,yes South Carolina wins by over 2.5 points,no Houston wins by over 4.5 points,no Oklahoma St. wins by over 5.5 points,yes Auburn wins by over 1.5 points,no Utah wins by over 9.5 points,no Penn St. wins by over 4.5 points,no Baylor wins by over 3.5 points,no Nebraska wins by over 7.5 points,no SMU wins by over 1.5 points,no Ole Miss wins by over 10.5 points,yes Georgia wins by over 5.5 points,yes Notre Dame wins by over 2.5 points,no Wake Forest wins by over 6.5 points,no Iowa St. wins by over 3.5 points,yes Memphis wins by over 3.5 points,no Ohio wins by over 1.5 points,no Wisconsin wins by over 1.5 points,no New York G wins by over 2.5 points,no Baltimore wins by over 1.5 points",
+        "volume": 11111.11,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026DJBRH4LUMWXHWH74",
         "category": "Exotics"
       }
     },
     {
-      "date": "2026-12-27",
-      "topic": "Business/Economy",
-      "volume1mo": 2777.0,
-      "share_pct": 1.2260401208715734,
+      "date": "2026-12-28",
+      "topic": "Sports",
+      "volume1mo": 609.75,
+      "share_pct": 0.16561441644772384,
       "event_count": 1,
       "example": {
-        "title": "yes Will Howard,yes Kyle Pitts Sr.,yes Derrick Henry",
-        "volume": 2777.0,
-        "event_ticker": "KXMVECROSSCATEGORY0-S2026FCBAYK53MHUDFEDA",
-        "category": "Exotics"
-      }
-    },
-    {
-      "date": "2026-12-27",
-      "topic": "Sports",
-      "volume1mo": 748.1600000000001,
-      "share_pct": 0.3303111907926815,
-      "event_count": 4,
-      "example": {
-        "title": "yes Ehime Orange Vikings,yes Iwate Bigbulls,yes Tokushima Gambarous,yes Aomori Wat's,yes Earthfriends Tokyo Z,yes Tin Chen,yes Ryotaro Taguchi,yes Pyotr Nesterov,yes Gunawan Trismuwantara,yes Sahaja Yamalapalli,yes Amarni Banks,yes Hiroshima Dragonflies,yes Nagoya Diamond Dolphins,yes Gunma Crane Thunders,yes Toyama Grouses,yes Utsunomiya Brex,yes Nagasaki Velca,yes Sendai 89Ers,yes Daegu Pegasus,yes Goyang Skygunners,yes Brisbane Bullets,yes Baroda Women",
-        "volume": 415.93,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026W3NVAMY2K4NXTIFI",
+        "title": "yes Detroit,yes Cincinnati,yes Kansas City,yes Jacksonville,yes Buffalo,yes Denver,yes Cleveland,yes Los Angeles R,yes Las Vegas,yes Minnesota,yes New York G,yes San Francisco,yes Pittsburgh,yes Walton",
+        "volume": 609.75,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026JUPKDWCNUFC6EZYD",
         "category": "Exotics"
       }
     }
   ],
   "topics_with_total": [
     {
-      "date": "2026-12-27",
-      "topic": "Tech & Science",
-      "volume1mo": "118596.34000000",
-      "share_pct": "52.36005439",
-      "event_count": "30"
-    },
-    {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "topic": "Unclassified",
-      "volume1mo": "94389.26000000",
-      "share_pct": "41.67267546",
-      "event_count": "107"
+      "volume1mo": "285381.48000000",
+      "share_pct": "77.51256626",
+      "event_count": "217"
     },
     {
-      "date": "2026-12-27",
-      "topic": "Geopolitics",
-      "volume1mo": "9990.80000000",
-      "share_pct": "4.41091885",
-      "event_count": "12"
+      "date": "2026-12-28",
+      "topic": "Tech & Science",
+      "volume1mo": "82183.24000000",
+      "share_pct": "22.32181933",
+      "event_count": "55"
     },
     {
-      "date": "2026-12-27",
-      "topic": "Business/Economy",
-      "volume1mo": "2777.00000000",
-      "share_pct": "1.22604012",
+      "date": "2026-12-28",
+      "topic": "Sports",
+      "volume1mo": "609.75000000",
+      "share_pct": "0.16561442",
       "event_count": "1"
     },
     {
-      "date": "2026-12-27",
-      "topic": "Sports",
-      "volume1mo": "748.16000000",
-      "share_pct": "0.33031119",
-      "event_count": "4"
-    },
-    {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "topic": "Total",
-      "volume1mo": "226501.56000000",
+      "volume1mo": "368174.47000000",
       "share_pct": "100.00000000",
-      "event_count": "154"
+      "event_count": "273"
     }
   ]
 }
