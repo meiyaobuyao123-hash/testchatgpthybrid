@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "platform": "Kalshi",
   "metric_label": "\u7d2f\u8ba1\u6210\u4ea4\u91cf",
   "source": "https://api.elections.kalshi.com/trade-api/v2/markets",
@@ -9,119 +9,119 @@
     "metric": "volume_fp"
   },
   "rows_fetched": 5000,
-  "positive_rows": 239,
-  "sample_rows": 239,
-  "sum_volume1mo": 345482.13,
-  "last_event_volume1mo": 0.13,
+  "positive_rows": 220,
+  "sample_rows": 220,
+  "sum_volume1mo": 176529.20999999988,
+  "last_event_volume1mo": 0.15,
   "topics": [
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "topic": "Unclassified",
-      "volume1mo": 152314.73999999996,
-      "share_pct": 44.08758855342242,
-      "event_count": 196,
+      "volume1mo": 134700.23999999987,
+      "share_pct": 76.30478831237049,
+      "event_count": 181,
       "example": {
-        "title": "yes Target Yield: 5.07975%,yes Target Yield: 4.88558%,yes Target Yield: 5.48468%,yes Target Yield: 4.91196%,yes Target Price: $461.22,yes Target Price: $88.40,yes Target Price: $48,500.40,no Target Price: $5.48750,no Target Price: $0.0468534,no Target Price: $1,553.56,no Target Price: $3,618.50,yes Target Price: $68.3111,no Target Price: $952.685,no Target Price: $1,425.883,no Target Price: $42.621,yes Target Price: $80.51,yes Target Price: $0.7589",
-        "volume": 16325.0,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026YG3J5Z4A766MJIHA",
+        "title": "no Tie,yes Brentford,yes Bournemouth,yes Arsenal,yes Chelsea,yes Nottingham Forest,yes Over 0.5 goals scored,yes Boston,yes Golden State,yes Detroit,yes New York,yes Philadelphia,yes Toronto,yes Florida,yes Edmonton,yes Vancouver,yes Toronto,yes Washington",
+        "volume": 33333.33,
+        "event_ticker": "KXMVECROSSCATEGORY-S20266JZ4WUR6GSFMADFH",
         "category": "Exotics"
       }
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "topic": "Tech & Science",
-      "volume1mo": 121071.61,
-      "share_pct": 35.04424671689966,
-      "event_count": 20,
+      "volume1mo": 35087.36,
+      "share_pct": 19.876234646945978,
+      "event_count": 34,
       "example": {
-        "title": "yes Cosima Bill,yes Abigeyle Bhopal,yes Ekaterina Yashina,yes Sana Garakani,yes Eva Zabolotnaia,yes Swanika Roy,yes Marija Semenistaja",
-        "volume": 83333.33,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026ZRADP7DZ2MAANVRV",
+        "title": "yes Brisbane,yes Ryuki Matsuda,yes Timofei Derepasko,yes Gerard Campana Lee,yes Samir Hamza Reguig,yes Branko Djuric,yes Sydney Zick,yes Facundo Grasso,yes Sandro Kopp,yes Nazim Makhlouf,yes Nicolas Robert,yes Iannis Miletich,yes Toufik Sahtali,yes Amir Omarkhanov,yes Ruslan Serazhetdinov,yes Reina Goto / Ikumi Yamazaki,yes Zeel Desai / Madhurima Sawant,yes Sonal Patil / Bela Tamhankar,yes Ekaterina Yashina / Ksenia Zaytseva,yes Anya Arora,yes Amarni Banks,yes Shrivalli Rashmikaa Bhamidipaty,yes Maria Golovina,yes Jiangxue Han,yes Louna Zoppas,yes Margot Phanthala,yes Jiyun Oh,yes Ella Seidel,yes Ma RuoXi,yes Eva Zabolotnaia,yes Nagasaki Velca,yes Mobis Phoebus,yes Brisbane Bullets",
+        "volume": 17500.0,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026XVLOHNUKCB7C32LP",
         "category": "Exotics"
       }
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "topic": "Geopolitics",
-      "volume1mo": 57438.02,
-      "share_pct": 16.625467719560486,
-      "event_count": 14,
+      "volume1mo": 6686.66,
+      "share_pct": 3.7878490477581614,
+      "event_count": 3,
       "example": {
-        "title": "yes Manchester City,yes Arsenal,yes Marko Maric,yes Sebastian Heinrich,yes Hugo Maurice,yes Facundo Grasso,yes Gabriele Pennaforti,yes Portland,yes Atlanta,yes Indiana,yes Oklahoma City,yes Philadelphia,yes San Antonio,yes Julius Randle: 15+,yes Deni Avdija: 15+,yes Damian Lillard: 10+,yes Nickeil Alexander-Walker: 15+,yes Norman Powell: 15+,yes Alperen Sengun: 15+,yes Kevin Durant: 15+,yes Austin Reaves: 20+,yes Luka Don\u010di\u0107: 30+,yes Pascal Siakam: 15+,yes Cooper Flagg: 25+,yes Bam Adebayo: 15+,yes Giannis Antetokounmpo: 20+,yes Tyler Herro: 10+,yes Shai Gilgeous-Alexander: 25+,yes Brandon Miller: 15+,yes Joel Embiid: 15+,yes Tyrese Maxey: 20+,yes Darius Acuff Jr.: 20+,yes Cedric Coward: 10+,yes Stephon Castle: 15+,yes Victor Wembanyama: 25+,yes Giannis Antetokounmpo: 8+,yes Isaiah Hartenstein: 8+,yes Victor Wembanyama: 10+",
-        "volume": 25000.0,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026ICOIZB33RUG55P5B",
+        "title": "yes Boston,yes Houston,yes Detroit,yes New York,yes Philadelphia,yes Toronto,yes North Carolina,yes Western Carolina,yes Notre Dame,yes Bucknell,yes Temple,yes Seton Hall,yes George Mason,yes Fresno St.,yes George Washington,yes SIU Edwardsville,yes Minnesota,yes Navy,yes Cincinnati,yes Florida,yes Edmonton,yes Seattle,yes Los Angeles,yes Washington",
+        "volume": 4020.0,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026OWSK3F4TBPIYXBJQ",
         "category": "Exotics"
       }
     },
     {
-      "date": "2026-12-29",
-      "topic": "Business/Economy",
-      "volume1mo": 14595.49,
-      "share_pct": 4.2246729230249915,
-      "event_count": 8,
-      "example": {
-        "title": "no Tie,yes Birmingham,no Tie,no Tie,yes Middlesbrough,yes Millwall,yes Norwich,no Tie,no Tie,yes Wolverhampton,yes West Bromwich,yes Wrexham,yes Barnsley,no Tie,yes Oxford United,no Tie,yes Leicester,no Tie,yes Sheffield Wednesday,yes Stockport,no Tie,yes Luton,yes Wycombe,yes Wadi Degla SC,no Tie,no Tie,yes Harrogate,yes Forest Green,yes Wealdstone,yes Manchester City,yes Leeds United",
-        "volume": 6666.66,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026EC2UAMIXZGFYBQUR",
-        "category": "Exotics"
-      }
-    },
-    {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "topic": "Sports",
-      "volume1mo": 62.27,
-      "share_pct": 0.018024087092435144,
+      "volume1mo": 29.06,
+      "share_pct": 0.01646186486644336,
       "event_count": 1,
       "example": {
-        "title": "yes Target price: 0.65196,yes Target Price: $2.75749,yes Target Price: $952.685,yes Target Price: $815.2993",
-        "volume": 62.27,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026S3XR7WTFGG7X4ATP",
+        "title": "no Target Price: $86.19,no Target Price: $1,397.179,yes Target Price: $78.07",
+        "volume": 29.06,
+        "event_ticker": "KXMVECROSSCATEGORY-S20265V5ZUX2IUKXFINHL",
+        "category": "Exotics"
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "topic": "Business/Economy",
+      "volume1mo": 25.89,
+      "share_pct": 0.014666128058920118,
+      "event_count": 1,
+      "example": {
+        "title": "yes Target Yield: 5.07682%,yes Target Yield: 4.86948%,yes Target Yield: 5.47346%,yes Target price: 0.64785,yes Target Price: $86.19,no Target Price: $48,638.90,yes Target Price: $5.47697,no Target Price: $1,575.06,yes Target price: 1.06251,yes Target Price: $3,558.06,yes Target Price: $2.3513,yes Target Price: $916.356,yes Target Price: $41.345,yes Target price: 162.453,yes Target Price: $78.07",
+        "volume": 25.89,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026OSQGMWTB3EFWESRN",
         "category": "Exotics"
       }
     }
   ],
   "topics_with_total": [
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "topic": "Unclassified",
-      "volume1mo": "152314.74000000",
-      "share_pct": "44.08758855",
-      "event_count": "196"
+      "volume1mo": "134700.24000000",
+      "share_pct": "76.30478831",
+      "event_count": "181"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "topic": "Tech & Science",
-      "volume1mo": "121071.61000000",
-      "share_pct": "35.04424672",
-      "event_count": "20"
+      "volume1mo": "35087.36000000",
+      "share_pct": "19.87623465",
+      "event_count": "34"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "topic": "Geopolitics",
-      "volume1mo": "57438.02000000",
-      "share_pct": "16.62546772",
-      "event_count": "14"
+      "volume1mo": "6686.66000000",
+      "share_pct": "3.78784905",
+      "event_count": "3"
     },
     {
-      "date": "2026-12-29",
-      "topic": "Business/Economy",
-      "volume1mo": "14595.49000000",
-      "share_pct": "4.22467292",
-      "event_count": "8"
-    },
-    {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "topic": "Sports",
-      "volume1mo": "62.27000000",
-      "share_pct": "0.01802409",
+      "volume1mo": "29.06000000",
+      "share_pct": "0.01646186",
       "event_count": "1"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
+      "topic": "Business/Economy",
+      "volume1mo": "25.89000000",
+      "share_pct": "0.01466613",
+      "event_count": "1"
+    },
+    {
+      "date": "2026-12-30",
       "topic": "Total",
-      "volume1mo": "345482.13000000",
+      "volume1mo": "176529.21000000",
       "share_pct": "100.00000000",
-      "event_count": "239"
+      "event_count": "220"
     }
   ]
 }
