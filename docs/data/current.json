@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "platform": "Polymarket",
   "metric_label": "\u8fd1 30 \u5929\u6210\u4ea4\u91cf",
   "source": "https://gamma-api.polymarket.com/events",
@@ -10,15 +10,15 @@
     "offset": "0..1980"
   },
   "rows_fetched": 2000,
-  "sum_volume1mo": 17166976484.884983,
-  "last_event_volume1mo": 2257691.777241,
+  "sum_volume1mo": 17184451635.436928,
+  "last_event_volume1mo": 2257359.776634999,
   "topics": [
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "topic": "Sports",
-      "volume1mo": 5781779934.809992,
-      "share_pct": 33.67966362568667,
-      "event_count": 1214,
+      "volume1mo": 5780590703.701209,
+      "share_pct": 33.6384938334649,
+      "event_count": 1213,
       "example": {
         "title": "Big Game Champion 2026",
         "volume1mo": 162843922.3865944,
@@ -51,11 +51,11 @@
       }
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "topic": "Politics",
-      "volume1mo": 3749536542.042402,
-      "share_pct": 21.841566249850448,
-      "event_count": 225,
+      "volume1mo": 3749842588.10367,
+      "share_pct": 21.821136150605643,
+      "event_count": 224,
       "example": {
         "title": "New York City Mayoral Election",
         "volume1mo": 304055908.8795998,
@@ -96,11 +96,11 @@
       }
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "topic": "Crypto",
-      "volume1mo": 2463733052.4886184,
-      "share_pct": 14.351584011650873,
-      "event_count": 303,
+      "volume1mo": 2462044516.3880434,
+      "share_pct": 14.327163697856596,
+      "event_count": 302,
       "example": {
         "title": "What price will Bitcoin hit in 2025?",
         "volume1mo": 118546584.85059871,
@@ -133,11 +133,11 @@
       }
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "topic": "Business/Economy",
-      "volume1mo": 2157154442.5873575,
-      "share_pct": 12.565721427338522,
-      "event_count": 50,
+      "volume1mo": 2161733309.2707257,
+      "share_pct": 12.57958854394228,
+      "event_count": 51,
       "example": {
         "title": "Fed decision in January?",
         "volume1mo": 581627249.1208935,
@@ -178,11 +178,11 @@
       }
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "topic": "Geopolitics",
-      "volume1mo": 1909192651.341031,
-      "share_pct": 11.121309876681075,
-      "event_count": 134,
+      "volume1mo": 1924481794.5353332,
+      "share_pct": 11.198971229124133,
+      "event_count": 136,
       "example": {
         "title": "US strikes Iran by...?",
         "volume1mo": 516640404.2881326,
@@ -219,10 +219,10 @@
       }
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "topic": "Culture",
-      "volume1mo": 891153320.2250942,
-      "share_pct": 5.191090702604086,
+      "volume1mo": 890897831.3128302,
+      "share_pct": 5.184325052745149,
       "event_count": 45,
       "example": {
         "title": "Will Zelenskyy wear a suit before July?",
@@ -236,10 +236,10 @@
       }
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "topic": "Tech & Science",
-      "volume1mo": 178191222.1376139,
-      "share_pct": 1.0379883859834376,
+      "volume1mo": 178625572.8722429,
+      "share_pct": 1.039460418416204,
       "event_count": 22,
       "example": {
         "title": "Which company has the best AI model end of January?",
@@ -273,10 +273,10 @@
       }
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "topic": "Unclassified",
       "volume1mo": 36235319.252875,
-      "share_pct": 0.2110757202048895,
+      "share_pct": 0.21086107384510494,
       "event_count": 7,
       "example": {
         "title": "Next Prime Minister of the Netherlands",
@@ -308,65 +308,65 @@
   ],
   "topics_with_total": [
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "topic": "Sports",
-      "volume1mo": "5781779934.80999184",
-      "share_pct": "33.67966363",
-      "event_count": "1214"
+      "volume1mo": "5780590703.70120907",
+      "share_pct": "33.63849383",
+      "event_count": "1213"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "topic": "Politics",
-      "volume1mo": "3749536542.04240179",
-      "share_pct": "21.84156625",
-      "event_count": "225"
+      "volume1mo": "3749842588.10367012",
+      "share_pct": "21.82113615",
+      "event_count": "224"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "topic": "Crypto",
-      "volume1mo": "2463733052.48861837",
-      "share_pct": "14.35158401",
-      "event_count": "303"
+      "volume1mo": "2462044516.38804340",
+      "share_pct": "14.32716370",
+      "event_count": "302"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "topic": "Business/Economy",
-      "volume1mo": "2157154442.58735752",
-      "share_pct": "12.56572143",
-      "event_count": "50"
+      "volume1mo": "2161733309.27072573",
+      "share_pct": "12.57958854",
+      "event_count": "51"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "topic": "Geopolitics",
-      "volume1mo": "1909192651.34103107",
-      "share_pct": "11.12130988",
-      "event_count": "134"
+      "volume1mo": "1924481794.53533316",
+      "share_pct": "11.19897123",
+      "event_count": "136"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "topic": "Culture",
-      "volume1mo": "891153320.22509420",
-      "share_pct": "5.19109070",
+      "volume1mo": "890897831.31283021",
+      "share_pct": "5.18432505",
       "event_count": "45"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "topic": "Tech & Science",
-      "volume1mo": "178191222.13761389",
-      "share_pct": "1.03798839",
+      "volume1mo": "178625572.87224290",
+      "share_pct": "1.03946042",
       "event_count": "22"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "topic": "Unclassified",
       "volume1mo": "36235319.25287500",
-      "share_pct": "0.21107572",
+      "share_pct": "0.21086107",
       "event_count": "7"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "topic": "Total",
-      "volume1mo": "17166976484.88498306",
+      "volume1mo": "17184451635.43692780",
       "share_pct": "100.00000000",
       "event_count": "2000"
     }

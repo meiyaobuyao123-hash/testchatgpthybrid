@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "platform": "Kalshi",
   "metric_label": "\u7d2f\u8ba1\u6210\u4ea4\u91cf",
   "source": "https://api.elections.kalshi.com/trade-api/v2/markets",
@@ -9,99 +9,79 @@
     "metric": "volume_fp"
   },
   "rows_fetched": 5000,
-  "positive_rows": 159,
-  "sample_rows": 159,
-  "sum_volume1mo": 171485.28,
-  "last_event_volume1mo": 0.01,
+  "positive_rows": 209,
+  "sample_rows": 209,
+  "sum_volume1mo": 196441.50000000003,
+  "last_event_volume1mo": 0.2,
   "topics": [
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "topic": "Unclassified",
-      "volume1mo": 127158.6,
-      "share_pct": 74.1513207430982,
-      "event_count": 127,
+      "volume1mo": 166517.55000000002,
+      "share_pct": 84.76699169981903,
+      "event_count": 178,
       "example": {
-        "title": "yes Missouri,yes UCLA,yes Ole Miss,yes Georgia,yes Notre Dame,yes Texas,yes Cincinnati,yes Kansas City,yes Washington,yes Buffalo,yes New England,yes Cleveland,yes Los Angeles R,yes Las Vegas,yes Minnesota,yes New Orleans,yes New York G,yes San Francisco,yes Pittsburgh,yes Seattle,yes Green Bay",
-        "volume": 25000.0,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026YIVY7HFWEEJKVSNK",
+        "title": "yes Western Sydney Wanderers,yes Leeds United wins 1st Half,yes Brighton wins 1st Half,yes Both Teams To Score,yes Both Teams To Score,yes Leeds United,yes Over 3.5 goals scored,yes Abha,yes Al Nassr,yes Al Ahli Saudi,yes Over 1.5 goals scored",
+        "volume": 18333.33,
+        "event_ticker": "KXMVECROSSCATEGORY-S20264MDJPXRNOHDB3AYI",
         "category": "Exotics"
       }
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "topic": "Tech & Science",
-      "volume1mo": 28499.96,
-      "share_pct": 16.619478943032313,
-      "event_count": 14,
+      "volume1mo": 26035.530000000002,
+      "share_pct": 13.253579309870878,
+      "event_count": 26,
       "example": {
-        "title": "yes Joe Burrow,yes Kenneth Walker III,yes Parker Washington: 1+,yes Josh Allen: 1+,yes Pat Bryant: 1+,yes Bijan Robinson: 1+,yes Chris Olave: 1+,yes Chuba Hubbard: 1+,yes Tetairoa McMillan: 1+,yes Jaxon Smith-Njigba: 1+",
-        "volume": 12500.0,
-        "event_ticker": "KXMVECROSSCATEGORY-S20267LXWSX7442OWNPWS",
+        "title": "yes Arthur Fils,yes Hubert Hurkacz,yes Ben Shelton,yes Gabriele Bosio,yes Hazem Naw,yes Kasra Rahmani,yes Astrid Cirotte,yes Maria Sholokhova,yes Maria Golovina,yes Ada Kumru,yes Ella Seidel,yes Mai Hontama,yes Gabriela Knutson,yes Caroline Dolehide,yes Guiomar Maristany Zuleta de Reales,yes Emiliana Arango,yes Emma Raducanu,yes Aliaksandra Sasnovich,yes Oksana Selekhmeteva,yes Rebecca Sramkova,yes Mary Stoiana,yes Shuai Zhang,yes Coco Gauff,yes Linda Noskova",
+        "volume": 4545.45,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026FICZQDOPH5CLVQFD",
         "category": "Exotics"
       }
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "topic": "Geopolitics",
-      "volume1mo": 15767.799999999997,
-      "share_pct": 9.194841679705686,
-      "event_count": 17,
+      "volume1mo": 3888.4199999999996,
+      "share_pct": 1.9794289903100917,
+      "event_count": 5,
       "example": {
-        "title": "yes Middlesbrough,yes Arsenal,yes Liverpool,yes Barcelona,yes Real Madrid,yes PSG,yes Cleveland,yes Los Angeles L,yes Atlanta,yes San Antonio,yes Howard wins by over 16.5 points,no Gonzaga wins by over 50.5 points,no North Dakota St. wins by over 40.5 points,no San Diego St. wins by over 45.5 points,no Omaha wins by over 45.5 points,no Hampton wins by over 45.5 points,no Columbia wins by over 45.5 points,yes Roma,yes Como,yes Inter,yes Napoli,yes Roma,yes Juventus",
-        "volume": 4761.9,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026EHT3B2FLTJ7LYV5O",
-        "category": "Exotics"
-      }
-    },
-    {
-      "date": "2026-12-31",
-      "topic": "Sports",
-      "volume1mo": 58.92,
-      "share_pct": 0.03435863416381861,
-      "event_count": 1,
-      "example": {
-        "title": "no Target Price: $476.43,no Target Price: $87.76,no Target Price: $51,218.79,no Target Price: $0.0481727,no Target Price: $69.9706,no Target Price: $0.7667",
-        "volume": 58.92,
-        "event_ticker": "KXMVECROSSCATEGORY-S2026SU2MLBFUZDPO4I3R",
+        "title": "yes Jacksonville,yes Minnesota,yes Shedeur Sanders: 1+,yes Cam Ward: 1+,yes Josh Allen: 200+,yes Jared Goff: 200+,yes Dak Prescott: 250+,yes Brock Purdy: 200+,yes Jordan Love: 225+,yes C.J. Stroud: 200+,yes George Kittle: 3+,yes Pat Bryant: 50+,yes Harold Fannin Jr.: 40+,yes KC Concepcion Jr.: 25+,yes Christian Watson: 40+,yes Matthew Golden: 40+,yes Nico Collins: 30+,yes Jahmyr Gibbs: 70+,yes Kansas City wins by over 6.5 points,yes Buffalo wins by over 7.5 points,yes San Francisco wins by over 10.5 points",
+        "volume": 2352.94,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026WXWJP6C4G2T7PNY2",
         "category": "Exotics"
       }
     }
   ],
   "topics_with_total": [
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "topic": "Unclassified",
-      "volume1mo": "127158.60000000",
-      "share_pct": "74.15132074",
-      "event_count": "127"
+      "volume1mo": "166517.55000000",
+      "share_pct": "84.76699170",
+      "event_count": "178"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "topic": "Tech & Science",
-      "volume1mo": "28499.96000000",
-      "share_pct": "16.61947894",
-      "event_count": "14"
+      "volume1mo": "26035.53000000",
+      "share_pct": "13.25357931",
+      "event_count": "26"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "topic": "Geopolitics",
-      "volume1mo": "15767.80000000",
-      "share_pct": "9.19484168",
-      "event_count": "17"
+      "volume1mo": "3888.42000000",
+      "share_pct": "1.97942899",
+      "event_count": "5"
     },
     {
-      "date": "2026-12-31",
-      "topic": "Sports",
-      "volume1mo": "58.92000000",
-      "share_pct": "0.03435863",
-      "event_count": "1"
-    },
-    {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "topic": "Total",
-      "volume1mo": "171485.28000000",
+      "volume1mo": "196441.50000000",
       "share_pct": "100.00000000",
-      "event_count": "159"
+      "event_count": "209"
     }
   ]
 }
