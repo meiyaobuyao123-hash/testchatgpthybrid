@@ -1,0 +1,127 @@
+{
+  "as_of": "2027-01-02",
+  "platform": "Kalshi",
+  "metric_label": "\u7d2f\u8ba1\u6210\u4ea4\u91cf",
+  "source": "https://api.elections.kalshi.com/trade-api/v2/markets",
+  "params": {
+    "limit": 500,
+    "cursor": "paginated",
+    "metric": "volume_fp"
+  },
+  "rows_fetched": 5000,
+  "positive_rows": 123,
+  "sample_rows": 123,
+  "sum_volume1mo": 150215.5200000001,
+  "last_event_volume1mo": 0.11,
+  "topics": [
+    {
+      "date": "2027-01-02",
+      "topic": "Unclassified",
+      "volume1mo": 101882.99000000005,
+      "share_pct": 67.82454302990794,
+      "event_count": 94,
+      "example": {
+        "title": "yes Arsenal,yes Aston Villa,yes Brentford,yes Brighton,yes Liverpool,yes Fulham,yes Hull City,yes Chelsea,yes Manchester City,yes Texas,yes Kansas City,yes Buffalo,yes Cleveland,yes Los Angeles R,yes Las Vegas,yes Minnesota,yes New Orleans,yes New York G,yes San Francisco,yes Pittsburgh,yes Seattle",
+        "volume": 25000.0,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026XZ7MNBP4CEZEFH5B",
+        "category": "Exotics"
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "topic": "Tech & Science",
+      "volume1mo": 34915.970000000016,
+      "share_pct": 23.243916474143276,
+      "event_count": 13,
+      "example": {
+        "title": "yes Titouan Droguet,yes Nishesh Basavareddy,yes Nuno Borges,yes Jaime Faria,yes Taylor Fritz,yes Yannick Hanfmann,yes Jiri Lehecka,yes Brandon Nakashima,yes Daniil Medvedev,yes Ben Shelton,yes Alex de Minaur,yes Alexander Zverev,yes Rinky Hijikata,yes Arsenal,yes Liverpool,yes Barcelona,yes Real Madrid,yes Miami,yes Oklahoma City,yes Roma,yes Como,yes Inter,yes Ekaterina Alexandrova,yes Ann Li,yes Coco Gauff,yes Belinda Bencic,yes Katie Boulter,yes Elise Mertens,yes Jasmine Paolini,yes Kamilla Rakhimova,yes Maria Sakkari",
+        "volume": 10000.0,
+        "event_ticker": "KXMVECROSSCATEGORY-S20266PNPNAMB2YIZC4RI",
+        "category": "Exotics"
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "topic": "Business/Economy",
+      "volume1mo": 6137.1900000000005,
+      "share_pct": 4.085589824540099,
+      "event_count": 4,
+      "example": {
+        "title": "yes Stockport,yes Arsenal,yes Brighton,yes Liverpool,yes Eibar,yes Barcelona,yes Real Sociedad,yes Atletico,yes Monaco,yes Lorient,yes Toulouse,yes Selangor FC,yes Al Qadsiah,yes Heart of Midlothian,yes Roma,yes Ajman,yes Al Ain",
+        "volume": 5000.0,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026CHNYAFCLTMUTX4ET",
+        "category": "Exotics"
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "topic": "Sports",
+      "volume1mo": 5306.64,
+      "share_pct": 3.532684239284993,
+      "event_count": 7,
+      "example": {
+        "title": "yes Valencia Basket,yes CB Malaga,yes Real Madrid,yes Bayern Munich,yes Riesen Ludwigsburg,yes TBB Trier,yes Niners Chemnitz,yes Rostock Seawolves,yes Esenler Erokspor,yes Fenerbahce Istanbul,yes Beijing Royal Fighters,yes Zhejiang Golden Bulls,yes Liaoning Flying Leopards,yes Jilin Northeast Tigers,yes Altiri Chiba,yes Hiroshima Dragonflies,yes Shimane Susanoo Magic,yes Shiga Lakestars,yes Illawarra Hawks,yes Adelaide 36ers",
+        "volume": 2186.95,
+        "event_ticker": "KXMVECROSSCATEGORY-S202665G4DCQGRQIQ4FZ7",
+        "category": "Exotics"
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "topic": "Geopolitics",
+      "volume1mo": 1972.73,
+      "share_pct": 1.3132664321236571,
+      "event_count": 5,
+      "example": {
+        "title": "yes Patrick Mahomes: 175+,yes Justin Herbert: 150+,yes Trevor Lawrence: 175+,no Jayden Daniels: 275+,yes Josh Allen: 175+,no Kyle McCord: 275+,no Shedeur Sanders: 275+,yes Matthew Stafford: 175+,yes Baker Mayfield: 125+,no Daniel Jones: 300+,no Spencer Rattler: 300+,yes Dak Prescott: 200+,no Jameis Winston: 300+,no Drew Allar: 275+,yes Cam Ward: 150+,yes Travis Kelce: 30+,yes Ladd McConkey: 20+,no Parker Washington: 100+,no Antonio Williams: 90+,no Khalil Shakir: 110+,no Harold Fannin Jr.: 90+,yes Drake London: 40+,yes Chris Olave: 40+,yes George Pickens: 50+,no Isaiah Likely: 100+,yes Malik Nabers: 40+,yes Kenneth Walker III: 50+,no Omarion Hampton: 90+,yes Bhayshul Tuten: 30+,no J.K. Dobbins: 80+,no Trevor Lawrence: 40+,yes James Cook III: 70+,yes Bijan Robinson: 40+,yes Cam Skattebo: 30+,no Rico Dowdle: 80+,yes Kenneth Walker III: 1+,no Patrick Mahomes: 1+,no Kimani Vidal: 1+,no Oronde Gadsden: 1+,no Ray Davis: 2+,no Max Klare: 1+,no Chris Godwin Jr.: 1+,yes Bijan Robinson: 1+,no Kansas City over 35.5 points,no Los Angeles C over 31.5 points",
+        "volume": 769.23,
+        "event_ticker": "KXMVECROSSCATEGORY-S2026NZ3B7TM2FUFUIULM",
+        "category": "Exotics"
+      }
+    }
+  ],
+  "topics_with_total": [
+    {
+      "date": "2027-01-02",
+      "topic": "Unclassified",
+      "volume1mo": "101882.99000000",
+      "share_pct": "67.82454303",
+      "event_count": "94"
+    },
+    {
+      "date": "2027-01-02",
+      "topic": "Tech & Science",
+      "volume1mo": "34915.97000000",
+      "share_pct": "23.24391647",
+      "event_count": "13"
+    },
+    {
+      "date": "2027-01-02",
+      "topic": "Business/Economy",
+      "volume1mo": "6137.19000000",
+      "share_pct": "4.08558982",
+      "event_count": "4"
+    },
+    {
+      "date": "2027-01-02",
+      "topic": "Sports",
+      "volume1mo": "5306.64000000",
+      "share_pct": "3.53268424",
+      "event_count": "7"
+    },
+    {
+      "date": "2027-01-02",
+      "topic": "Geopolitics",
+      "volume1mo": "1972.73000000",
+      "share_pct": "1.31326643",
+      "event_count": "5"
+    },
+    {
+      "date": "2027-01-02",
+      "topic": "Total",
+      "volume1mo": "150215.52000000",
+      "share_pct": "100.00000000",
+      "event_count": "123"
+    }
+  ]
+}
